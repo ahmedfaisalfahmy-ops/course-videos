@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<pattern id="conc" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8 L8 0" stroke="#0D1526" stroke-width="0.8" opacity="0.3"/></pattern>
+<pattern id="soil" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#9A6631" opacity="0.4"/><circle cx="8" cy="7" r="1" fill="#9A6631" opacity="0.4"/></pattern>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+<marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A33A2A"/></marker>
+
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+.rt { text-anchor: end; direction: ltr; }
+</style>
+<text x="300" y="26" class="ttl">تسلسل تركيب التسليح</text>
+<rect x="110" y="46" width="380" height="50" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="71" r="13" fill="#0D1526"/>
+<text x="466" y="76" class="white" style="font-size:13px">١</text>
+<text x="290" y="67" class="bold" style="font-size:14.5px">فرش الحديد السفلي</text>
+<text x="290" y="85" class="sm">في الاتجاه الصحيح وبتوزيع متساوي</text>
+<line x1="300" y1="96" x2="300" y2="102" stroke="#9A6631" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="110" y="102" width="380" height="50" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="127" r="13" fill="#0D1526"/>
+<text x="466" y="132" class="white" style="font-size:13px">٢</text>
+<text x="290" y="123" class="bold" style="font-size:14.5px">الحديد العلوي على الكراسي</text>
+<text x="290" y="141" class="sm">بالمنسوب المطلوب</text>
+<line x1="300" y1="152" x2="300" y2="158" stroke="#9A6631" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="110" y="158" width="380" height="50" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="183" r="13" fill="#0D1526"/>
+<text x="466" y="188" class="white" style="font-size:13px">٣</text>
+<text x="290" y="179" class="bold" style="font-size:14.5px">تسليح الأعمدة (الأشاير)</text>
+<text x="290" y="197" class="sm">وربطه بشبكة القاعدة</text>
+<line x1="300" y1="208" x2="300" y2="214" stroke="#9A6631" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="110" y="214" width="380" height="50" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="239" r="13" fill="#0D1526"/>
+<text x="466" y="244" class="white" style="font-size:13px">٤</text>
+<text x="290" y="235" class="bold" style="font-size:14.5px">الكانات والحواف</text>
+<text x="290" y="253" class="sm">حسب الرسومات</text>
+<line x1="300" y1="264" x2="300" y2="270" stroke="#9A6631" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="110" y="270" width="380" height="50" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="295" r="13" fill="#0D1526"/>
+<text x="466" y="300" class="white" style="font-size:13px">٥</text>
+<text x="290" y="291" class="bold" style="font-size:14.5px">الأغطية</text>
+<text x="290" y="309" class="sm">من أسفل ومن الجوانب ومن أعلى</text>
+<text x="300" y="352" class="lbl">الغطاء بيتظبط في الآخر قبل الصب، مش بعد ما الخرسانة تنشف.</text>
+</svg>

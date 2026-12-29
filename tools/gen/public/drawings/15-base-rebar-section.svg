@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 332" width="600" height="332">
+<defs>
+<pattern id="conc" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8 L8 0" stroke="#0D1526" stroke-width="0.8" opacity="0.3"/></pattern>
+<pattern id="soil" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#9A6631" opacity="0.4"/><circle cx="8" cy="7" r="1" fill="#9A6631" opacity="0.4"/></pattern>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+<marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A33A2A"/></marker>
+
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+.rt { text-anchor: end; direction: ltr; }
+</style>
+<text x="300" y="26" class="ttl">قطاع في قاعدة مسلحة</text>
+<rect x="70" y="278" width="460" height="26" fill="url(#soil)" opacity="0.55"/>
+<text x="300" y="296" class="sm" style="font-size:12px;fill:#6B5B4A">تربة</text>
+<rect x="70" y="252" width="460" height="26" fill="url(#conc)" stroke="#0D1526" stroke-width="1.1"/>
+<text x="300" y="270" class="sm" style="font-size:12.5px">خرسانة النظافة</text>
+<rect x="150" y="110" width="300" height="142" fill="#FFFFFF" stroke="#0D1526" stroke-width="1.8"/>
+<line x1="162" y1="228" x2="438" y2="228" stroke="#9A6631" stroke-width="2.4"/>
+<line x1="162" y1="238" x2="438" y2="238" stroke="#9A6631" stroke-width="2.4"/>
+<line x1="162" y1="130" x2="438" y2="130" stroke="#9A6631" stroke-width="2.4"/>
+<line x1="162" y1="140" x2="438" y2="140" stroke="#9A6631" stroke-width="2.4"/>
+<line x1="195" y1="140" x2="195" y2="228" stroke="#C08A4E" stroke-width="2.4"/>
+<line x1="300" y1="140" x2="300" y2="228" stroke="#C08A4E" stroke-width="2.4"/>
+<line x1="405" y1="140" x2="405" y2="228" stroke="#C08A4E" stroke-width="2.4"/>
+<line x1="250" y1="130" x2="250" y2="62" stroke="#A33A2A" stroke-width="3.2"/>
+<line x1="350" y1="130" x2="350" y2="62" stroke="#A33A2A" stroke-width="3.2"/>
+<line x1="466" y1="76" x2="354" y2="76" stroke="#A33A2A" stroke-width="1.2" marker-end="url(#a1)"/>
+<text x="472" y="72" class="rt bold" style="font-size:13px;fill:#A33A2A">أشاير الأعمدة</text>
+<line x1="542" y1="135" x2="452" y2="135" stroke="#0D1526" stroke-width="1.2" marker-end="url(#a1)"/>
+<text x="548" y="131" class="rt sm" style="font-size:12.5px">حديد علوي</text>
+<line x1="542" y1="233" x2="452" y2="233" stroke="#0D1526" stroke-width="1.2" marker-end="url(#a1)"/>
+<text x="548" y="229" class="rt sm" style="font-size:12.5px">الفرشة السفلية</text>
+<line x1="112" y1="196" x2="158" y2="196" stroke="#2F6B4F" stroke-width="1.2" marker-end="url(#a1)"/>
+<text x="106" y="192" class="rt sm" style="font-size:12.5px">غطاء جانبي</text>
+<text x="247" y="214" class="sm" style="font-size:12.5px;fill:#2E6B3E">غطاء سفلي</text>
+<line x1="247" y1="218" x2="247" y2="245" stroke="#2F6B4F" stroke-width="1.2" marker-end="url(#a1)"/>
+<text x="300" y="326" class="lbl">الغطاء مطلوب تحت حديد الفرشة، وعلى جوانب القاعدة، وفوق الحديد العلوي.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<pattern id="conc" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8 L8 0" stroke="#0D1526" stroke-width="0.8" opacity="0.3"/></pattern>
+<pattern id="soil" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#9A6631" opacity="0.4"/><circle cx="8" cy="7" r="1" fill="#9A6631" opacity="0.4"/></pattern>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+<marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A33A2A"/></marker>
+
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+.rt { text-anchor: end; direction: ltr; }
+</style>
+<text x="300" y="26" class="ttl">أخطاء متكررة في تسليح القاعدة</text>
+<rect x="70" y="58" width="460" height="58" rx="6" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.1"/>
+<circle cx="510" cy="87" r="6" fill="#A33A2A"/>
+<text x="494" y="84" class="rt bold" style="font-size:14px">قلب اتجاه الفرشة</text>
+<text x="494" y="103" class="rt sm" style="font-size:12.5px">الرئيسي بقى في الاتجاه الغلط</text>
+<rect x="70" y="124" width="460" height="58" rx="6" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.1"/>
+<circle cx="510" cy="153" r="6" fill="#A33A2A"/>
+<text x="494" y="150" class="rt bold" style="font-size:14px">كراسي غير كافية</text>
+<text x="494" y="169" class="rt sm" style="font-size:12.5px">الحديد العلوي بيهبط أثناء الصب</text>
+<rect x="70" y="190" width="460" height="58" rx="6" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.1"/>
+<circle cx="510" cy="219" r="6" fill="#A33A2A"/>
+<text x="494" y="216" class="rt bold" style="font-size:14px">أشاير بموضع غلط</text>
+<text x="494" y="235" class="rt sm" style="font-size:12.5px">تقسيط مخالف للمحاور</text>
+<rect x="70" y="256" width="460" height="58" rx="6" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.1"/>
+<circle cx="510" cy="285" r="6" fill="#A33A2A"/>
+<text x="494" y="282" class="rt bold" style="font-size:14px">أغطية غير كافية</text>
+<text x="494" y="301" class="rt sm" style="font-size:12.5px">صدأ مبكر في القاعدة</text>
+<text x="300" y="348" class="lbl">الأربع أخطاء دول بيضعّفوا القاعدة من غير ما تبان في الصب.</text>
+</svg>
