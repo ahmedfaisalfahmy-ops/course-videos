@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+</style>
+<text x="300" y="26" class="ttl">الحفر في القطاع: السند والتحميل والنزول</text>
+<line x1="30" y1="90" x2="570" y2="90" stroke="#9A6631" stroke-width="2"/>
+<rect x="40" y="90" width="150" height="150" fill="#E8DCCB"/>
+<rect x="190" y="90" width="110" height="150" fill="#FFFFFF"/>
+<line x1="190" y1="90" x2="190" y2="240" stroke="#A33A2A" stroke-width="3"/>
+<text x="120" y="170" class="sm">جانب رأسي غير مسنود</text>
+<text x="196" y="262" class="bold" style="fill:#A33A2A;font-size:13px">خطر انهيار</text>
+<path d="M 330 90 L 420 240 L 560 240 L 560 90 Z" fill="#E8DCCB"/>
+<line x1="330" y1="90" x2="420" y2="240" stroke="#2F6B4F" stroke-width="2.6"/>
+<text x="470" y="150" class="sm">ميل آمن حسب نوع التربة</text>
+<rect x="300" y="46" width="150" height="40" rx="4" fill="#FBEFE6" stroke="#C08A4E" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="375" y="71" class="sm">ممنوع تحميل الحرف</text>
+<line x1="375" y1="86" x2="375" y2="98" stroke="#9A6631" stroke-width="1.4" marker-end="url(#a2)"/>
+<line x1="240" y1="92" x2="240" y2="238" stroke="#0D1526" stroke-width="2.4"/>
+<line x1="262" y1="92" x2="262" y2="238" stroke="#0D1526" stroke-width="2.4"/>
+<line x1="240" y1="110" x2="262" y2="110" stroke="#0D1526" stroke-width="1.8"/>
+<line x1="240" y1="132" x2="262" y2="132" stroke="#0D1526" stroke-width="1.8"/>
+<line x1="240" y1="154" x2="262" y2="154" stroke="#0D1526" stroke-width="1.8"/>
+<line x1="240" y1="176" x2="262" y2="176" stroke="#0D1526" stroke-width="1.8"/>
+<line x1="240" y1="198" x2="262" y2="198" stroke="#0D1526" stroke-width="1.8"/>
+<line x1="240" y1="220" x2="262" y2="220" stroke="#0D1526" stroke-width="1.8"/>
+<text x="251" y="262" class="sm">سلم ثابت</text>
+<rect x="30" y="286" width="540" height="70" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<text x="300" y="310" class="bold">قبل النزول لأي حفر</text>
+<text x="300" y="332" class="sm">جوانب مسنودة أو ميل آمن + منع التحميل على الحرف + سلم ثابت</text>
+<text x="300" y="350" class="sm">والتربة المشبعة بالمياه أخطر: بتنزل من غير ما تنذر</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+</style>
+<text x="300" y="28" class="ttl">مهمات الوقاية الشخصية (PPE)</text>
+<rect x="310" y="52" width="260" height="76" rx="7" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.3"/>
+<circle cx="536" cy="90" r="17" fill="#0D1526"/>
+<text x="536" y="96" class="white" style="font-size:14px">١</text>
+<text x="430" y="84" class="bold" style="font-size:14.5px">خوذة</text>
+<text x="430" y="108" class="sm">حماية الرأس من السقوط والصدم</text>
+<rect x="30" y="52" width="260" height="76" rx="7" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.3"/>
+<circle cx="256" cy="90" r="17" fill="#0D1526"/>
+<text x="256" y="96" class="white" style="font-size:14px">٢</text>
+<text x="150" y="84" class="bold" style="font-size:14.5px">نظارة</text>
+<text x="150" y="108" class="sm">حماية العين من الشرر والأتربة</text>
+<rect x="310" y="144" width="260" height="76" rx="7" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.3"/>
+<circle cx="536" cy="182" r="17" fill="#0D1526"/>
+<text x="536" y="188" class="white" style="font-size:14px">٣</text>
+<text x="430" y="176" class="bold" style="font-size:14.5px">جوانتي</text>
+<text x="430" y="200" class="sm">حماية اليد من الحديد والخامة</text>
+<rect x="30" y="144" width="260" height="76" rx="7" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.3"/>
+<circle cx="256" cy="182" r="17" fill="#0D1526"/>
+<text x="256" y="188" class="white" style="font-size:14px">٤</text>
+<text x="150" y="176" class="bold" style="font-size:14.5px">كوتشي سلامة</text>
+<text x="150" y="200" class="sm">حماية القدم من الدبابيس والسقوط</text>
+<rect x="310" y="236" width="260" height="76" rx="7" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.3"/>
+<circle cx="536" cy="274" r="17" fill="#0D1526"/>
+<text x="536" y="280" class="white" style="font-size:14px">٥</text>
+<text x="430" y="268" class="bold" style="font-size:14.5px">حزام أمان</text>
+<text x="430" y="292" class="sm">لأي شغل على ارتفاع</text>
+<rect x="30" y="236" width="260" height="76" rx="7" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.3"/>
+<circle cx="256" cy="274" r="17" fill="#0D1526"/>
+<text x="256" y="280" class="white" style="font-size:14px">٦</text>
+<text x="150" y="268" class="bold" style="font-size:14.5px">سترة عاكسة</text>
+<text x="150" y="292" class="sm">وضوح في حركة المعدات</text>
+<text x="300" y="360" class="lbl">المهمات شرط دخول الموقع، مش نصيحة — ومين مايلتزمش بيتوقف عن الشغل.</text>
+</svg>

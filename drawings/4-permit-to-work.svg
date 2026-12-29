@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+</style>
+<text x="300" y="28" class="ttl">تصريح العمل: إمتى بيتكتب وإمتى بيتقفل</text>
+<rect x="110" y="52" width="380" height="50" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="77" r="14" fill="#C08A4E"/>
+<text x="466" y="83" class="white" style="font-size:14px">١</text>
+<text x="290" y="74" class="bold">تحديد العمل الخطر</text>
+<text x="290" y="92" class="sm">حفر عميق، عمل ساخن، ارتفاع، كهرباء</text>
+<line x1="300" y1="102" x2="300" y2="110" stroke="#9A6631" stroke-width="1.6" marker-end="url(#a2)"/>
+<rect x="110" y="110" width="380" height="50" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="135" r="14" fill="#C08A4E"/>
+<text x="466" y="141" class="white" style="font-size:14px">٢</text>
+<text x="290" y="132" class="bold">تقييم المخاطر</text>
+<text x="290" y="150" class="sm">إيه اللي ممكن يحصل، وإيه اللي بيمنعه</text>
+<line x1="300" y1="160" x2="300" y2="168" stroke="#9A6631" stroke-width="1.6" marker-end="url(#a2)"/>
+<rect x="110" y="168" width="380" height="50" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="193" r="14" fill="#C08A4E"/>
+<text x="466" y="199" class="white" style="font-size:14px">٣</text>
+<text x="290" y="190" class="bold">تصريح مكتوب</text>
+<text x="290" y="208" class="sm">Permit to Work موقّع قبل بدء العمل</text>
+<line x1="300" y1="218" x2="300" y2="226" stroke="#9A6631" stroke-width="1.6" marker-end="url(#a2)"/>
+<rect x="110" y="226" width="380" height="50" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="251" r="14" fill="#C08A4E"/>
+<text x="466" y="257" class="white" style="font-size:14px">٤</text>
+<text x="290" y="248" class="bold">تنفيذ بمراقبة</text>
+<text x="290" y="266" class="sm">مراقب موجود ووسائل الوقاية متوفرة</text>
+<line x1="300" y1="276" x2="300" y2="284" stroke="#9A6631" stroke-width="1.6" marker-end="url(#a2)"/>
+<rect x="110" y="284" width="380" height="50" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="309" r="14" fill="#C08A4E"/>
+<text x="466" y="315" class="white" style="font-size:14px">٥</text>
+<text x="290" y="306" class="bold">إقفال التصريح</text>
+<text x="290" y="324" class="sm">العمل خلص والمنطقة اتأمنت</text>
+<text x="300" y="358" class="lbl">التصريح من غير تقييم مخاطر = ورقة بتتوقع، مش إجراء سلامة.</text>
+</svg>
