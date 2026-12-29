@@ -1310,3 +1310,7 @@ body:has(> #root > .artifact-card) { background: transparent; }
 body:has(> #root > .artifact-card) > #root { padding: 0px; }
 #root > .artifact-card { border-radius: 0px; box-shadow: none; background: transparent; }
 
+
+/* درس الخنزيرة: الشرائح تتحرك في عمود واحد بحجم موحّد */
+.tc-drawings:has(img[src*="11-slide-"]) { grid-template-columns: 1fr !important; max-width: 1080px; }
+.tc-drawings:has(img[src*="11-slide-"]) .tc-figure img { border-radius: 14px; }
