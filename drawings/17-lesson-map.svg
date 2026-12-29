@@ -16,21 +16,21 @@ text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D15
 <text x="479" y="104" class="sm">أبعاد الحديد في المقطع</text>
 <text x="479" y="128" class="sm">أ، ب، ج، د، هـ</text>
 <text x="479" y="156" class="num"><tspan direction="ltr" unicode-bidi="embed">٥</tspan></text>
-<text x="479" y="178" class="sm">بنود · صفحة<tspan direction="ltr" unicode-bidi="embed"> ٢٣-٩</tspan></text>
+<text x="479" y="178" class="sm">بنود · صفحة<tspan direction="ltr" unicode-bidi="embed"> ٩-٢٣</tspan></text>
 
 <rect x="207" y="52" width="172" height="152" rx="8" fill="#FBF7F1" stroke="#C08A4E" stroke-width="1.4"/>
 <text x="293" y="80" class="box">بند<tspan direction="ltr" unicode-bidi="embed"> ٢</tspan></text>
 <text x="293" y="104" class="sm">ترتيب أسياخ التسليح</text>
 <text x="293" y="128" class="sm">أ … و</text>
 <text x="293" y="156" class="num"><tspan direction="ltr" unicode-bidi="embed">٦</tspan></text>
-<text x="293" y="178" class="sm">فروع · صفحة<tspan direction="ltr" unicode-bidi="embed"> ٢٣-٩</tspan></text>
+<text x="293" y="178" class="sm">فروع · صفحة<tspan direction="ltr" unicode-bidi="embed"> ٩-٢٣</tspan></text>
 
 <rect x="28" y="52" width="172" height="152" rx="8" fill="#FBF7F1" stroke="#C08A4E" stroke-width="1.4"/>
-<text x="114" y="80" class="box">بند<tspan direction="ltr" unicode-bidi="embed"> ٤-٩-٩</tspan></text>
+<text x="114" y="80" class="box">بند<tspan direction="ltr" unicode-bidi="embed"> ٩-٤-٤</tspan></text>
 <text x="114" y="104" class="sm">العناصر سابقة الصب</text>
 <text x="114" y="128" class="sm">أ … د</text>
 <text x="114" y="156" class="num"><tspan direction="ltr" unicode-bidi="embed">٤</tspan></text>
-<text x="114" y="178" class="sm">بنود · صفحة<tspan direction="ltr" unicode-bidi="embed"> ٢٤-٩</tspan></text>
+<text x="114" y="178" class="sm">بنود · صفحة<tspan direction="ltr" unicode-bidi="embed"> ٩-٢٤</tspan></text>
 
 <text x="300" y="236" class="sm">كل رقم هنا بالنص الحرفي من نسخة الكود</text>
 <text x="300" y="262" class="sm">والحالة اللي البند مش ذاكرها بنكتبها «غير مُدرج»</text>
