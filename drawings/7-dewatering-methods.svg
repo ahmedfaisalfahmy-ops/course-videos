@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<pattern id="soil" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#9A6631" opacity="0.45"/><circle cx="8" cy="7" r="1" fill="#9A6631" opacity="0.45"/></pattern>
+<pattern id="wet" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 9 L9 0" stroke="#2E6E8E" stroke-width="0.9" opacity="0.4"/></pattern>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+<marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A33A2A"/></marker>
+<marker id="a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2E6E8E"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+</style>
+<text x="300" y="26" class="ttl">ثلاث طرق للنزح</text>
+<rect x="36" y="44" width="168" height="268" rx="8" fill="#FBF9F5" stroke="#C08A4E" stroke-width="1.2"/>
+<text x="120" y="70" class="bold">نزح سطحي</text>
+<rect x="66" y="92" width="108" height="96" fill="url(#soil)" stroke="#0D1526" stroke-width="1.4"/>
+<rect x="66" y="160" width="108" height="28" fill="url(#wet)" stroke="#0D1526" stroke-width="1"/>
+<rect x="102" y="168" width="36" height="20" fill="#FFFFFF" stroke="#2E6E8E" stroke-width="1.4"/>
+<text x="120" y="183" class="sm" style="fill:#2E6E8E">بيارة</text>
+<line x1="156" y1="150" x2="156" y2="112" stroke="#2E6E8E" stroke-width="1.6" marker-end="url(#a4)"/>
+<text x="120" y="248" class="sm">بيارة داخل الحفر + طلمبة</text>
+<text x="120" y="284" class="sm" style="fill:#A33A2A">لحد مياه بسيط</text>
+<rect x="218" y="44" width="168" height="268" rx="8" fill="#FBF9F5" stroke="#C08A4E" stroke-width="1.2"/>
+<text x="302" y="70" class="bold">نزح بالإبر</text>
+<rect x="248" y="92" width="108" height="96" fill="url(#soil)" stroke="#0D1526" stroke-width="1.4"/>
+<rect x="248" y="160" width="108" height="28" fill="url(#wet)" stroke="#0D1526" stroke-width="1"/>
+<line x1="236" y1="96" x2="236" y2="150" stroke="#2E6E8E" stroke-width="2.2" opacity="0.9"/>
+<line x1="258" y1="96" x2="258" y2="150" stroke="#2E6E8E" stroke-width="2.2" opacity="0.9"/>
+<line x1="280" y1="96" x2="280" y2="150" stroke="#2E6E8E" stroke-width="2.2" opacity="0.9"/>
+<line x1="302" y1="96" x2="302" y2="150" stroke="#2E6E8E" stroke-width="2.2" opacity="0.9"/>
+<line x1="324" y1="96" x2="324" y2="150" stroke="#2E6E8E" stroke-width="2.2" opacity="0.9"/>
+<line x1="346" y1="96" x2="346" y2="150" stroke="#2E6E8E" stroke-width="2.2" opacity="0.9"/>
+<line x1="234" y1="96" x2="350" y2="96" stroke="#2E6E8E" stroke-width="1.6"/>
+<text x="302" y="248" class="sm">شبكة مواسير حوالين الحفر</text>
+<text x="302" y="284" class="sm">منسوب منخفض نسبيًا</text>
+<rect x="400" y="44" width="168" height="268" rx="8" fill="#FBF9F5" stroke="#C08A4E" stroke-width="1.2"/>
+<text x="484" y="70" class="bold">آبار عميقة</text>
+<rect x="430" y="92" width="108" height="96" fill="url(#soil)" stroke="#0D1526" stroke-width="1.4"/>
+<rect x="430" y="160" width="108" height="28" fill="url(#wet)" stroke="#0D1526" stroke-width="1"/>
+<circle cx="444" cy="206" r="9" fill="#FFFFFF" stroke="#2E6E8E" stroke-width="1.8"/>
+<line x1="444" y1="197" x2="444" y2="140" stroke="#2E6E8E" stroke-width="1.6" stroke-dasharray="4 3"/>
+<circle cx="524" cy="206" r="9" fill="#FFFFFF" stroke="#2E6E8E" stroke-width="1.8"/>
+<line x1="524" y1="197" x2="524" y2="140" stroke="#2E6E8E" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="484" y="248" class="sm">لكميات كبيرة وأعماق أكبر</text>
+<text x="484" y="284" class="sm">أعماق وكميات كبيرة</text>
+<text x="300" y="338" class="lbl">الاختيار على حسب العمق والكمية ونوع التربة — مش على حسب المتاح في الموقع.</text>
+<text x="300" y="360" class="sm">والثلاثة لازم يتوقفوا بالتدريج، مش مرة واحدة.</text>
+</svg>

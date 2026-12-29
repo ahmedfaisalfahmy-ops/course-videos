@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<pattern id="soil" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#9A6631" opacity="0.45"/><circle cx="8" cy="7" r="1" fill="#9A6631" opacity="0.45"/></pattern>
+<pattern id="spoil" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="6" r="1.1" fill="#9A6631" opacity="0.6"/><circle cx="6" cy="2" r="1.1" fill="#9A6631" opacity="0.6"/></pattern>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+<marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A33A2A"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+</style>
+<text x="300" y="26" class="ttl">الحفر في ثلاث مراحل</text>
+<rect x="34" y="48" width="168" height="240" rx="8" fill="#FBF9F5" stroke="#C08A4E" stroke-width="1.2"/>
+<rect x="34" y="48" width="168" height="34" rx="8" fill="#0D1526"/>
+<text x="118" y="71" class="white" style="font-size:14px">قبل الحفر</text>
+<circle cx="180" cy="94" r="2.6" fill="#C08A4E"/>
+<text x="172" y="98" class="sm" style="font-size:12px">مراجعة الجسات ومنسوب المياه</text>
+<circle cx="180" cy="128" r="2.6" fill="#C08A4E"/>
+<text x="172" y="132" class="sm" style="font-size:12px">تحديد مسارات المرافق</text>
+<circle cx="180" cy="162" r="2.6" fill="#C08A4E"/>
+<text x="172" y="166" class="sm" style="font-size:12px">منسوب التأسيس النهائي</text>
+<line x1="206" y1="168" x2="220" y2="168" stroke="#9A6631" stroke-width="1.6" marker-end="url(#a2)"/>
+<rect x="224" y="48" width="168" height="240" rx="8" fill="#FBF9F5" stroke="#C08A4E" stroke-width="1.2"/>
+<rect x="224" y="48" width="168" height="34" rx="8" fill="#0D1526"/>
+<text x="308" y="71" class="white" style="font-size:14px">أثناء الحفر</text>
+<circle cx="370" cy="94" r="2.6" fill="#C08A4E"/>
+<text x="362" y="98" class="sm" style="font-size:12px">حفر بخطوات منظمة</text>
+<circle cx="370" cy="128" r="2.6" fill="#C08A4E"/>
+<text x="362" y="132" class="sm" style="font-size:12px">ميل آمن أو سند للجوانب</text>
+<circle cx="370" cy="162" r="2.6" fill="#C08A4E"/>
+<text x="362" y="166" class="sm" style="font-size:12px">ناتج الحفر بعيد عن الحرف</text>
+<circle cx="370" cy="196" r="2.6" fill="#C08A4E"/>
+<text x="362" y="200" class="sm" style="font-size:12px">نزح وتصريف أول بأول</text>
+<line x1="396" y1="168" x2="410" y2="168" stroke="#9A6631" stroke-width="1.6" marker-end="url(#a2)"/>
+<rect x="414" y="48" width="168" height="240" rx="8" fill="#FBF9F5" stroke="#C08A4E" stroke-width="1.2"/>
+<rect x="414" y="48" width="168" height="34" rx="8" fill="#0D1526"/>
+<text x="498" y="71" class="white" style="font-size:14px">استلام القاع</text>
+<circle cx="560" cy="94" r="2.6" fill="#C08A4E"/>
+<text x="552" y="98" class="sm" style="font-size:12px">قاع نضيف ومتماسك</text>
+<circle cx="560" cy="128" r="2.6" fill="#C08A4E"/>
+<text x="552" y="132" class="sm" style="font-size:12px">منسوب مطابق للتصميم</text>
+<circle cx="560" cy="162" r="2.6" fill="#C08A4E"/>
+<text x="552" y="166" class="sm" style="font-size:12px">مفيش مياه راكدة</text>
+<circle cx="560" cy="196" r="2.6" fill="#C08A4E"/>
+<text x="552" y="200" class="sm" style="font-size:12px">استلام مشترك قبل العادية</text>
+<text x="300" y="316" class="lbl">المرحلة اللي بتتنسى هي استلام القاع، وهي اللي بتحدد عمر الأساس.</text>
+<text x="300" y="338" class="sm">صب الخرسانة العادية بعد الاستلام فورًا، مش بعد يوم.</text>
+</svg>
