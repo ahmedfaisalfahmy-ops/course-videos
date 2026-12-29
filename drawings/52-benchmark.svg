@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 402" width="600" height="402">
+<defs>
+<pattern id="soil" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="10" stroke="#d8c9a8" stroke-width="3"/>
+</pattern>
+<pattern id="conc" width="8" height="8" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.4" fill="#D3CEC6"/>
+<circle cx="6" cy="6" r="1.4" fill="#D3CEC6"/>
+</pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 19px; text-anchor: middle;
+        paint-order: stroke; stroke: #ffffff; stroke-width: 3.2px; stroke-linejoin: round; }
+.dim { fill: #9A6631; font-size: 18px; font-weight: 600; }
+.ttl { font-size: 21px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 18px; fill: #4A5568; }
+.eq { font-size: 19px; font-weight: 700; fill: #0D1526; }
+</style>
+<text x="300" y="26" class="ttl">نقل المنسوب من الروبير — قراءة رجوع وقراءة أمام</text><rect x="0" y="170" width="600" height="140" fill="url(#soil)" stroke="#B9A98A"/><rect x="380" y="170" width="220" height="100" fill="#ffffff"/><line x1="380" y1="170" x2="380" y2="270" stroke="#B9A98A" stroke-width="2"/><line x1="380" y1="270" x2="600" y2="270" stroke="#B9A98A" stroke-width="2"/><rect x="72" y="156" width="14" height="26" fill="#C08A4E"/><circle cx="79" cy="156" r="5" fill="#0D1526"/><text x="152" y="148" class="dim">الروبير ١٢٫٥٠</text><line x1="250" y1="124" x2="222" y2="170" stroke="#0D1526" stroke-width="2.4"/><line x1="250" y1="124" x2="278" y2="170" stroke="#0D1526" stroke-width="2.4"/><line x1="250" y1="124" x2="250" y2="170" stroke="#0D1526" stroke-width="2.4"/><rect x="236" y="108" width="28" height="16" rx="3" fill="#0D1526"/><line x1="90" y1="116" x2="500" y2="116" stroke="#C08A4E" stroke-width="1.4" stroke-dasharray="8 5"/><rect x="86" y="116" width="7" height="40" fill="#C08A4E"/><text x="180" y="100" class="dim">قراءة الرجوع ١٫٤٥</text><rect x="466" y="116" width="7" height="154" fill="#C08A4E"/><text x="512" y="100" class="dim">قراءة الأمام ٢٫٣٠</text><line x1="380" y1="270" x2="600" y2="270" stroke="#C08A4E" stroke-width="1.6" stroke-dasharray="9 5"/><text x="452" y="294" class="dim">منسوب القاع ١١٫٦٥</text><text x="300" y="352" class="lbl">منسوب القاع = منسوب الروبير + قراءة الرجوع − قراءة الأمام</text><text x="300" y="384" class="eq">١٢٫٥٠ + ١٫٤٥ − ٢٫٣٠ = ١١٫٦٥</text>
+</svg>

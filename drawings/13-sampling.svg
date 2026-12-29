@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<pattern id="soil" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="10" stroke="#d8c9a8" stroke-width="3"/>
+</pattern>
+<pattern id="conc" width="8" height="8" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.4" fill="#D3CEC6"/>
+<circle cx="6" cy="6" r="1.4" fill="#D3CEC6"/>
+</pattern>
+<pattern id="plain" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="9" stroke="#B3ADA3" stroke-width="2"/>
+</pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 17px; text-anchor: middle;
+        paint-order: stroke; stroke: #ffffff; stroke-width: 3.4px; stroke-linejoin: round; }
+.inv { stroke: none; }
+.lbl { font-size: 16px; fill: #5F5A52; }
+.dim { fill: #9A6631; font-size: 16px; font-weight: 600; }
+.ttl { font-size: 20px; font-weight: 700; fill: #0D1526; }
+.big { font-size: 18px; font-weight: 700; fill: #0D1526; }
+</style>
+<text x="300" y="30" class="ttl">سحب العينة</text><line x1="0" y1="300" x2="600" y2="300" stroke="#b9a781" stroke-width="3"/><rect x="190" y="150" width="300" height="110" rx="26" fill="#F4F1EC" stroke="#0D1526" stroke-width="2.5"/><path d="M 220 255 q 50 -76 120 -76 q 70 0 120 76" fill="none" stroke="#0D1526" stroke-width="2" stroke-dasharray="6 4"/><text x="340" y="196" class="big">سيارة خرسانة جاهزة</text><rect x="492" y="200" width="66" height="60" rx="8" fill="#dfe8f5" stroke="#0D1526" stroke-width="2"/><circle cx="238" cy="292" r="19" fill="#2A3244"/><circle cx="330" cy="292" r="19" fill="#2A3244"/><circle cx="420" cy="292" r="19" fill="#2A3244"/><circle cx="520" cy="292" r="19" fill="#2A3244"/><line x1="340" y1="136" x2="340" y2="262" stroke="#0D1526" stroke-width="2.5" stroke-dasharray="8 5"/><text x="340" y="126" class="dim">من منتصف السيارة</text><rect x="60" y="250" width="40" height="40" fill="#ffffff" stroke="#0D1526" stroke-width="2"/><line x1="60" y1="250" x2="100" y2="290" stroke="#0D1526" stroke-width="1.2"/><rect x="108" y="250" width="40" height="40" fill="#ffffff" stroke="#0D1526" stroke-width="2"/><line x1="108" y1="250" x2="148" y2="290" stroke="#0D1526" stroke-width="1.2"/><text x="104" y="232" class="lbl">مكعبات ١٥ سم</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<pattern id="soil" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="10" stroke="#d8c9a8" stroke-width="3"/>
+</pattern>
+<pattern id="conc" width="8" height="8" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.4" fill="#D3CEC6"/>
+<circle cx="6" cy="6" r="1.4" fill="#D3CEC6"/>
+</pattern>
+<pattern id="plain" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="9" stroke="#B3ADA3" stroke-width="2"/>
+</pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 17px; text-anchor: middle;
+        paint-order: stroke; stroke: #ffffff; stroke-width: 3.4px; stroke-linejoin: round; }
+.inv { stroke: none; }
+.lbl { font-size: 16px; fill: #5F5A52; }
+.dim { fill: #9A6631; font-size: 16px; font-weight: 600; }
+.ttl { font-size: 20px; font-weight: 700; fill: #0D1526; }
+.big { font-size: 18px; font-weight: 700; fill: #0D1526; }
+</style>
+<text x="300" y="30" class="ttl">نظافة تحت القاعدة</text><rect x="0" y="300" width="600" height="80" fill="url(#soil)"/><line x1="0" y1="300" x2="600" y2="300" stroke="#b9a781" stroke-width="2"/><rect x="160" y="215" width="300" height="85" fill="#F4F1EC" stroke="#0D1526" stroke-width="2"/><rect x="160" y="215" width="300" height="85" fill="url(#conc)" opacity="0.55"/><circle cx="180" cy="232" r="4.5" fill="#0D1526"/><circle cx="180" cy="283" r="4.5" fill="#0D1526"/><circle cx="206" cy="232" r="4.5" fill="#0D1526"/><circle cx="206" cy="283" r="4.5" fill="#0D1526"/><circle cx="232" cy="232" r="4.5" fill="#0D1526"/><circle cx="232" cy="283" r="4.5" fill="#0D1526"/><circle cx="258" cy="232" r="4.5" fill="#0D1526"/><circle cx="258" cy="283" r="4.5" fill="#0D1526"/><circle cx="284" cy="232" r="4.5" fill="#0D1526"/><circle cx="284" cy="283" r="4.5" fill="#0D1526"/><circle cx="310" cy="232" r="4.5" fill="#0D1526"/><circle cx="310" cy="283" r="4.5" fill="#0D1526"/><circle cx="336" cy="232" r="4.5" fill="#0D1526"/><circle cx="336" cy="283" r="4.5" fill="#0D1526"/><circle cx="362" cy="232" r="4.5" fill="#0D1526"/><circle cx="362" cy="283" r="4.5" fill="#0D1526"/><circle cx="388" cy="232" r="4.5" fill="#0D1526"/><circle cx="388" cy="283" r="4.5" fill="#0D1526"/><circle cx="414" cy="232" r="4.5" fill="#0D1526"/><circle cx="414" cy="283" r="4.5" fill="#0D1526"/><circle cx="440" cy="232" r="4.5" fill="#0D1526"/><circle cx="440" cy="283" r="4.5" fill="#0D1526"/><text x="310" y="264" class="big">قاعدة مسلحة</text><rect x="120" y="300" width="380" height="42" fill="#F7F5F1" stroke="#0D1526" stroke-width="2"/><rect x="120" y="300" width="380" height="42" fill="url(#plain)" opacity="0.5"/><text x="310" y="328" class="big">خرسانة عادية (نظافة)</text><line x1="522" y1="300" x2="522" y2="342" stroke="#0D1526" stroke-width="1.6" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="528" y="326.0" text-anchor="start" class="dim">١٠ سم</text><line x1="120" y1="370" x2="160" y2="370" stroke="#0D1526" stroke-width="1.6" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="140.0" y="363" class="dim">١٠ سم</text><text x="300" y="196" class="lbl">منسوب مضبوط وسطح مستوي</text><line x1="300" y1="201" x2="300" y2="212" stroke="#7A736A" stroke-width="1.4"/>
+</svg>

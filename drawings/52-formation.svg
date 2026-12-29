@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+<defs>
+<pattern id="soil" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="10" stroke="#d8c9a8" stroke-width="3"/>
+</pattern>
+<pattern id="conc" width="8" height="8" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.4" fill="#D3CEC6"/>
+<circle cx="6" cy="6" r="1.4" fill="#D3CEC6"/>
+</pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 19px; text-anchor: middle;
+        paint-order: stroke; stroke: #ffffff; stroke-width: 3.2px; stroke-linejoin: round; }
+.dim { fill: #9A6631; font-size: 18px; font-weight: 600; }
+.ttl { font-size: 21px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 18px; fill: #4A5568; }
+.eq { font-size: 19px; font-weight: 700; fill: #0D1526; }
+</style>
+<text x="300" y="26" class="ttl">منسوب التأسيس وخرسانة النظافة — مقطع</text><rect x="0" y="80" width="100" height="250" fill="url(#soil)" stroke="#B9A98A"/><rect x="520" y="80" width="80" height="250" fill="url(#soil)" stroke="#B9A98A"/><rect x="100" y="200" width="420" height="130" fill="url(#soil)" stroke="#B9A98A"/><line x1="100" y1="80" x2="100" y2="200" stroke="#B9A98A" stroke-width="2"/><line x1="520" y1="80" x2="520" y2="200" stroke="#B9A98A" stroke-width="2"/><rect x="170" y="176" width="260" height="24" fill="url(#conc)" stroke="#8C857A" stroke-width="1.4"/><rect x="190" y="96" width="220" height="80" fill="none" stroke="#0D1526" stroke-width="1.8" stroke-dasharray="7 5"/><line x1="24" y1="200" x2="520" y2="200" stroke="#C08A4E" stroke-width="1.6" stroke-dasharray="9 5"/><path d="M104 200 L114 193 L124 200 Z" fill="#C08A4E"/><text x="300" y="140" class="lbl">القاعدة المسلحة (بتتبني فوق النظافة)</text><text x="64" y="226" class="dim" style="font-size:15px">منسوب التأسيس</text><text x="300" y="240" class="lbl">خرسانة نظافة ١٠ سم — بتبرز ١٠ سم من كل جانب</text><text x="50" y="262" class="lbl">تربة أصلية</text><text x="560" y="262" class="lbl">تربة أصلية</text><line x1="452" y1="176" x2="452" y2="200" stroke="#0D1526" stroke-width="1.4"/><line x1="445" y1="176" x2="459" y2="176" stroke="#0D1526" stroke-width="1.4"/><line x1="445" y1="200" x2="459" y2="200" stroke="#0D1526" stroke-width="1.4"/><text x="462" y="192" class="dim" text-anchor="start">١٠ سم</text><line x1="432" y1="188" x2="444" y2="188" stroke="#9A6631" stroke-width="0.9" stroke-dasharray="3 3"/><text x="300" y="300" class="lbl">القاع منضف ومستوي وبمنسوب واحد</text><text x="300" y="324" class="lbl">والنظافة هي اللي بتضبط منسوب القاعدة</text>
+</svg>
