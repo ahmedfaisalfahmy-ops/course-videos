@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 15px; fill: #3C4658; }
+.note { font-size: 13px; fill: #3C4658; }
+.dim { font-size: 15px; font-weight: 700; fill: #9A6631; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+</style>
+<text x="300" y="30" class="ttl">إيه اللي لازم يكون موجود قبل ما البند يتنفذ</text>
+<rect x="110" y="52" width="380" height="44" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="74" r="13" fill="#C08A4E"/>
+<text x="466" y="79" style="fill:#FFFFFF;font-weight:700;font-size:14px">١</text>
+<text x="290" y="71" class="bold">لوحة معتمدة ومواصفات</text>
+<text x="290" y="88" class="note">آخر إصدار من الاستشاري، مش نسخة قديمة</text>
+<line x1="300" y1="96" x2="300" y2="106" stroke="#9A6631" stroke-width="1.6" marker-end="url(#a2)"/>
+<rect x="110" y="106" width="380" height="44" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="128" r="13" fill="#C08A4E"/>
+<text x="466" y="133" style="fill:#FFFFFF;font-weight:700;font-size:14px">٢</text>
+<text x="290" y="125" class="bold">استفسار فني (RFI)</text>
+<text x="290" y="142" class="note">لو اللوحة غامضة أو ناقصة: سؤال رسمي قبل التنفيذ</text>
+<line x1="300" y1="150" x2="300" y2="160" stroke="#9A6631" stroke-width="1.6" marker-end="url(#a2)"/>
+<rect x="110" y="160" width="380" height="44" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="182" r="13" fill="#C08A4E"/>
+<text x="466" y="187" style="fill:#FFFFFF;font-weight:700;font-size:14px">٣</text>
+<text x="290" y="179" class="bold">منهجية تنفيذ معتمدة</text>
+<text x="290" y="196" class="note">الخطوات والمعدات ومراحل الفحص</text>
+<line x1="300" y1="204" x2="300" y2="214" stroke="#9A6631" stroke-width="1.6" marker-end="url(#a2)"/>
+<rect x="110" y="214" width="380" height="44" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="236" r="13" fill="#C08A4E"/>
+<text x="466" y="241" style="fill:#FFFFFF;font-weight:700;font-size:14px">٤</text>
+<text x="290" y="233" class="bold">تنفيذ البند</text>
+<text x="290" y="250" class="note">بالمنسوب والقطاع والمواصفات المطلوبة</text>
+<line x1="300" y1="258" x2="300" y2="268" stroke="#9A6631" stroke-width="1.6" marker-end="url(#a2)"/>
+<rect x="110" y="268" width="380" height="44" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="290" r="13" fill="#C08A4E"/>
+<text x="466" y="295" style="fill:#FFFFFF;font-weight:700;font-size:14px">٥</text>
+<text x="290" y="287" class="bold">استلام ومحضر</text>
+<text x="290" y="304" class="note">قياس وصورة وتوقيع، والمحضر يتحفظ</text>
+<line x1="300" y1="312" x2="300" y2="322" stroke="#9A6631" stroke-width="1.6" marker-end="url(#a2)"/>
+<rect x="110" y="322" width="380" height="44" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="344" r="13" fill="#C08A4E"/>
+<text x="466" y="349" style="fill:#FFFFFF;font-weight:700;font-size:14px">٦</text>
+<text x="290" y="341" class="bold">تقرير يومي</text>
+<text x="290" y="358" class="note">العمالة والمعدات والأعمال والملاحظات</text>
+</svg>

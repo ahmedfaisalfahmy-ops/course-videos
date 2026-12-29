@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+<marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9AA3AE"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+</style>
+<text x="300" y="28" class="ttl">المسار الحرج: البنود اللي مينفعش تتأخر</text>
+<rect x="420" y="70" width="80" height="42" rx="6" fill="#FBEFE6" stroke="#A33A2A" stroke-width="1.8"/>
+<text x="460" y="96" class="bold" style="font-size:13.5px">تجهيز الموقع</text>
+<rect x="330" y="70" width="80" height="42" rx="6" fill="#FBEFE6" stroke="#A33A2A" stroke-width="1.8"/>
+<text x="370" y="96" class="bold" style="font-size:13.5px">حفر</text>
+<rect x="240" y="70" width="80" height="42" rx="6" fill="#FBEFE6" stroke="#A33A2A" stroke-width="1.8"/>
+<text x="280" y="96" class="bold" style="font-size:13.5px">قواعد</text>
+<rect x="150" y="70" width="80" height="42" rx="6" fill="#FBEFE6" stroke="#A33A2A" stroke-width="1.8"/>
+<text x="190" y="96" class="bold" style="font-size:13.5px">أعمدة</text>
+<rect x="60" y="70" width="80" height="42" rx="6" fill="#FBEFE6" stroke="#A33A2A" stroke-width="1.8"/>
+<text x="100" y="96" class="bold" style="font-size:13.5px">أسقف</text>
+<line x1="420" y1="91" x2="410" y2="91" stroke="#A33A2A" stroke-width="2.2" marker-end="url(#a2)"/>
+<line x1="330" y1="91" x2="320" y2="91" stroke="#A33A2A" stroke-width="2.2" marker-end="url(#a2)"/>
+<line x1="240" y1="91" x2="230" y2="91" stroke="#A33A2A" stroke-width="2.2" marker-end="url(#a2)"/>
+<line x1="150" y1="91" x2="140" y2="91" stroke="#A33A2A" stroke-width="2.2" marker-end="url(#a2)"/>
+<rect x="270" y="180" width="110" height="42" rx="6" fill="#F4F6F8" stroke="#9AA3AE" stroke-width="1.4"/>
+<text x="325" y="206" class="sm">مباني (متوازية)</text>
+<line x1="300" y1="112" x2="300" y2="180" stroke="#9AA3AE" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a3)"/>
+<rect x="420" y="180" width="110" height="42" rx="6" fill="#F4F6F8" stroke="#9AA3AE" stroke-width="1.4"/>
+<text x="475" y="206" class="sm">توريد حديد</text>
+<line x1="440" y1="112" x2="475" y2="180" stroke="#9AA3AE" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a3)"/>
+<rect x="60" y="252" width="22" height="14" fill="#FBEFE6" stroke="#A33A2A" stroke-width="1.6"/>
+<text x="230" y="264" class="sm">مسار حرج: أي تأخير فيه بيأخر المشروع كله</text>
+<rect x="60" y="282" width="22" height="14" fill="#F4F6F8" stroke="#9AA3AE" stroke-width="1.4"/>
+<text x="230" y="294" class="sm">شغل متوازي: ليه هامش، لكن برضه بيتابع</text>
+<text x="300" y="352" class="lbl">البنود على المسار الحرج بتتابع يوم بيوم، والباقي أسبوع بأسبوع.</text>
+</svg>

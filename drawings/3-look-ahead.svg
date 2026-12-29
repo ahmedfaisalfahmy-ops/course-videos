@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+<marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9AA3AE"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+</style>
+<text x="300" y="28" class="ttl">المتابعة: خطة قصيرة المدى وقفل الأسبوع</text>
+<rect x="330" y="52" width="230" height="80" rx="7" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.4"/>
+<text x="445" y="84" class="bold">خطة قصيرة المدى</text>
+<text x="445" y="108" class="sm">من ٣ إلى ٤ أسابيع بتفصيل العمالة والمواد</text>
+<rect x="40" y="52" width="230" height="80" rx="7" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.4"/>
+<text x="155" y="84" class="bold">تنفيذ الأسبوع</text>
+<text x="155" y="108" class="sm">بالموارد المتفق عليها</text>
+<rect x="40" y="158" width="230" height="80" rx="7" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.4"/>
+<text x="155" y="190" class="bold">قياس التقدم</text>
+<text x="155" y="214" class="sm">نسبة كل بند مقابل المخطط</text>
+<rect x="330" y="158" width="230" height="80" rx="7" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.4"/>
+<text x="445" y="190" class="bold">مقارنة وتوثيق</text>
+<text x="445" y="214" class="sm">الفرق والسبب مكتوب</text>
+<line x1="330" y1="92" x2="278" y2="92" stroke="#9A6631" stroke-width="1.8" marker-end="url(#a2)"/>
+<line x1="155" y1="132" x2="155" y2="154" stroke="#9A6631" stroke-width="1.8" marker-end="url(#a2)"/>
+<line x1="270" y1="198" x2="322" y2="198" stroke="#9A6631" stroke-width="1.8" marker-end="url(#a2)"/>
+<path d="M 445 158 L 445 144 L 445 136 L 560 136 L 560 96" fill="none" stroke="#0D1526" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a1)"/>
+<text x="300" y="262" class="sm">تصحيح: موارد زيادة، أو إعادة ترتيب، أو طلب قرار من الإشراف</text>
+<rect x="60" y="280" width="480" height="54" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<text x="300" y="302" class="bold">مرحلة رئيسية (Milestone)</text>
+<text x="300" y="322" class="sm">تاريخ ثابت بيتسلم عليه — بيتقفل بمحضر، مش بوعد</text>
+<text x="300" y="360" class="lbl">التأخير اللي مش مكتوب وسببه، بيتحول لتأخير في المشروع كله.</text>
+</svg>

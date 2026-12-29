@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 15px; fill: #3C4658; }
+.note { font-size: 13px; fill: #3C4658; }
+.dim { font-size: 15px; font-weight: 700; fill: #9A6631; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+</style>
+<text x="300" y="28" class="ttl">التقرير اليومي: خمس خانات بتتحفظ كل يوم</text>
+<rect x="70" y="46" width="460" height="296" rx="8" fill="#FFFFFF" stroke="#C08A4E" stroke-width="1.4"/>
+<rect x="70" y="46" width="460" height="34" rx="8" fill="#0D1526"/>
+<text x="300" y="69" class="white">التقرير اليومي (Daily Report)</text>
+<text x="300" y="112" class="bold" style="font-size:14.5px">العمالة</text>
+<text x="300" y="130" class="note">كل فئة وعددها: نجار، حداد، مشغّل، عادي</text>
+<line x1="90" y1="142" x2="510" y2="142" stroke="#E2D8CB" stroke-width="1"/>
+<text x="300" y="164" class="bold" style="font-size:14.5px">المعدات</text>
+<text x="300" y="182" class="note">اللي اشتغل، واللي واقف والسبب</text>
+<line x1="90" y1="194" x2="510" y2="194" stroke="#E2D8CB" stroke-width="1"/>
+<text x="300" y="216" class="bold" style="font-size:14.5px">أعمال اليوم</text>
+<text x="300" y="234" class="note">البند والكمية والموقع بالبلوك والمحور</text>
+<line x1="90" y1="246" x2="510" y2="246" stroke="#E2D8CB" stroke-width="1"/>
+<text x="300" y="268" class="bold" style="font-size:14.5px">ملاحظات ومعوقات</text>
+<text x="300" y="286" class="note">أي حاجة عطّلت الشغل، واللي محتاج قرار</text>
+<line x1="90" y1="298" x2="510" y2="298" stroke="#E2D8CB" stroke-width="1"/>
+<text x="300" y="320" class="bold" style="font-size:14.5px">استلامات</text>
+<text x="300" y="338" class="note">البنود المستلمة النهارده وأرقام محاضرها</text>
+<line x1="90" y1="350" x2="510" y2="350" stroke="#E2D8CB" stroke-width="1"/>
+<text x="300" y="366" class="lbl" style="font-size:13.5px">بيتكتب ويتوقّع كل يوم، وبيتحفظ في دفتر الموقع.</text>
+</svg>
