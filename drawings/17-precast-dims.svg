@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<marker id="c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 15px; text-anchor: middle; direction: rtl;
+        paint-order: stroke; stroke: #ffffff; stroke-width: 3px; stroke-linejoin: round; }
+.ttl { font-size: 19px; font-weight: 700; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.dim { fill: #9A6631; font-size: 15px; font-weight: 700; }
+.sm { font-size: 13px; fill: #3C4658; }
+</style>
+
+<text x="300" y="28" class="ttl">سابقة الصب: طول العنصر وسُمك القطاع</text>
+
+<text x="300" y="58" class="dim">أ — الأبعاد الأفقية (طول العنصر)</text>
+<rect x="80" y="74" width="440" height="34" fill="#DCE3EA" stroke="#0D1526" stroke-width="1.8"/>
+<line x1="80" y1="126" x2="520" y2="126" stroke="#9A6631" stroke-width="1.6" marker-start="url(#c1)" marker-end="url(#c1)"/>
+<text x="300" y="148" class="dim">الطول</text>
+<text x="470" y="172" class="sm">حتى<tspan direction="ltr" unicode-bidi="embed"> ٣٫٠٠</tspan> م: <tspan direction="ltr" unicode-bidi="embed">±٣</tspan> مم</text>
+<text x="470" y="194" class="sm"><tspan direction="ltr" unicode-bidi="embed">٣٫٠٠–٤٫٥٠</tspan> م: <tspan direction="ltr" unicode-bidi="embed">±٥</tspan> مم</text>
+<text x="470" y="216" class="sm"><tspan direction="ltr" unicode-bidi="embed">٤٫٥٠–٦٫٠٠</tspan> م: <tspan direction="ltr" unicode-bidi="embed">±٦</tspan> مم</text>
+<text x="180" y="172" class="sm">كل<tspan direction="ltr" unicode-bidi="embed"> ٦٫٠٠</tspan> م إضافية: <tspan direction="ltr" unicode-bidi="embed">±٦</tspan> مم</text>
+<text x="180" y="194" class="sm">أكبر من<tspan direction="ltr" unicode-bidi="embed"> ١٨٫٠٠</tspan> م: <tspan direction="ltr" unicode-bidi="embed">±٢٠</tspan> مم</text>
+
+<line x1="60" y1="234" x2="540" y2="234" stroke="#E6DACB" stroke-width="1"/>
+
+<text x="300" y="262" class="dim">ب — مقاسات قطاع العنصر</text>
+<rect x="120" y="276" width="150" height="76" fill="#DCE3EA" stroke="#0D1526" stroke-width="1.8"/>
+<line x1="120" y1="272" x2="270" y2="272" stroke="#9A6631" stroke-width="1.4" marker-start="url(#c1)" marker-end="url(#c1)"/>
+<line x1="288" y1="276" x2="288" y2="352" stroke="#9A6631" stroke-width="1.4" marker-start="url(#c1)" marker-end="url(#c1)"/>
+<text x="195" y="368" class="lbl">العرض</text>
+<text x="322" y="316" class="lbl">السُمك</text>
+<text x="470" y="286" class="sm">حتى<tspan direction="ltr" unicode-bidi="embed"> ١٥٠</tspan> مم: <tspan direction="ltr" unicode-bidi="embed">±٣</tspan> مم</text>
+<text x="470" y="308" class="sm"><tspan direction="ltr" unicode-bidi="embed">١٥٠–٤٥٠</tspan> مم: <tspan direction="ltr" unicode-bidi="embed">±٥</tspan> مم</text>
+<text x="470" y="330" class="sm"><tspan direction="ltr" unicode-bidi="embed">٤٥٠–٩٠٠</tspan> مم: <tspan direction="ltr" unicode-bidi="embed">±٦</tspan> مم</text>
+<text x="470" y="352" class="sm">أكبر من<tspan direction="ltr" unicode-bidi="embed"> ٩٠٠</tspan> مم: <tspan direction="ltr" unicode-bidi="embed">±١٠</tspan> مم</text>
+</svg>

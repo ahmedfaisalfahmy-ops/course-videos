@@ -21,8 +21,8 @@ text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D15
 <line x1="300" y1="210" x2="300" y2="230" stroke="#0D1526" stroke-width="1.4" marker-start="url(#a1)" marker-end="url(#a1)"/>
 <text x="300" y="252" class="dim">التحدب — انحراف جسم العنصر</text>
 <text x="300" y="286" class="note">الاستقامة: انحراف مركز القطاع عن المحور الافتراضي</text>
-<text x="300" y="310" class="dim">حتى ٦٫٠٠ م: ±٣ مم · من ٦٫٠٠ حتى ١٢٫٠٠ م: ±٦ مم · من ١٢٫٠٠ حتى ١٨٫٠٠ م: ±١٠ مم · أكبر من ١٨٫٠٠ م: ±١٢ مم</text>
-<text x="300" y="336" class="dim">التحدب: حتى ٣٫٠٠ م ±٣ مم · أكبر من ٦٫٠٠ م ±٦ مم</text>
+<text x="300" y="310" class="dim">حتى<tspan direction="ltr" unicode-bidi="embed"> ٦٫٠٠</tspan> م: <tspan direction="ltr" unicode-bidi="embed">±٣</tspan> مم · من<tspan direction="ltr" unicode-bidi="embed"> ٦٫٠٠</tspan> حتى<tspan direction="ltr" unicode-bidi="embed"> ١٢٫٠٠</tspan> م: <tspan direction="ltr" unicode-bidi="embed">±٦</tspan> مم · من<tspan direction="ltr" unicode-bidi="embed"> ١٢٫٠٠</tspan> حتى<tspan direction="ltr" unicode-bidi="embed"> ١٨٫٠٠</tspan> م: <tspan direction="ltr" unicode-bidi="embed">±١٠</tspan> مم · أكبر من<tspan direction="ltr" unicode-bidi="embed"> ١٨٫٠٠</tspan> م: <tspan direction="ltr" unicode-bidi="embed">±١٢</tspan> مم</text>
+<text x="300" y="336" class="dim">التحدب: حتى<tspan direction="ltr" unicode-bidi="embed"> ٣٫٠٠</tspan> م <tspan direction="ltr" unicode-bidi="embed">±٣</tspan> مم · أكبر من<tspan direction="ltr" unicode-bidi="embed"> ٦٫٠٠</tspan> م <tspan direction="ltr" unicode-bidi="embed">±٦</tspan> مم</text>
 <rect x="180" y="348" width="240" height="26" rx="5" fill="#FBF1E6" stroke="#C08A4E" stroke-width="1.2"/>
-<text x="300" y="366" class="note">بين ٣٫٠٠ و٦٫٠٠ م: غير مُدرج</text>
+<text x="300" y="366" class="note">بين<tspan direction="ltr" unicode-bidi="embed"> ٣٫٠٠</tspan> و<tspan direction="ltr" unicode-bidi="embed">٦٫٠٠</tspan> م: غير مُدرج</text>
 </svg>
