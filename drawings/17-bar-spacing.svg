@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl;
+        paint-order: stroke; stroke: #ffffff; stroke-width: 3.2px; stroke-linejoin: round; }
+.lbl { font-size: 15px; fill: #3C4658; }
+.dim { fill: #9A6631; font-size: 15px; font-weight: 700; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.note { font-size: 14px; fill: #3C4658; }
+</style>
+<text x="300" y="26" class="ttl">توزيع الأسياخ والمسافات</text>
+<rect x="80" y="70" width="440" height="110" fill="#DCE3EA" stroke="#0D1526" stroke-width="2"/>
+<circle cx="130" cy="150" r="8" fill="#C08A4E" stroke="#9A6631" stroke-width="1.4"/>
+<circle cx="198" cy="150" r="8" fill="#C08A4E" stroke="#9A6631" stroke-width="1.4"/>
+<circle cx="266" cy="150" r="8" fill="#C08A4E" stroke="#9A6631" stroke-width="1.4"/>
+<circle cx="334" cy="150" r="8" fill="#C08A4E" stroke="#9A6631" stroke-width="1.4"/>
+<circle cx="402" cy="150" r="8" fill="#C08A4E" stroke="#9A6631" stroke-width="1.4"/>
+<circle cx="470" cy="150" r="8" fill="#C08A4E" stroke="#9A6631" stroke-width="1.4"/>
+<line x1="140" y1="176" x2="188" y2="176" stroke="#9A6631" stroke-width="1.4" marker-start="url(#a2)" marker-end="url(#a2)"/>
+<line x1="208" y1="176" x2="256" y2="176" stroke="#9A6631" stroke-width="1.4" marker-start="url(#a2)" marker-end="url(#a2)"/>
+<line x1="276" y1="176" x2="324" y2="176" stroke="#9A6631" stroke-width="1.4" marker-start="url(#a2)" marker-end="url(#a2)"/>
+<line x1="344" y1="176" x2="392" y2="176" stroke="#9A6631" stroke-width="1.4" marker-start="url(#a2)" marker-end="url(#a2)"/>
+<line x1="412" y1="176" x2="460" y2="176" stroke="#9A6631" stroke-width="1.4" marker-start="url(#a2)" marker-end="url(#a2)"/>
+<text x="300" y="198" class="dim">المسافة بين الأسياخ</text>
+<text x="300" y="232" class="note">الحد الأدنى: قطر السيخ · أو ١٫٥ المقاس الاعتباري الأكبر للركام · أو ٢٥ مم</text>
+<text x="300" y="258" class="dim">تماثل التوزيع: ±٥ مم</text>
+<rect x="80" y="276" width="440" height="80" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.4"/>
+<text x="300" y="300" class="dim">التفاوت في المسافات</text>
+<text x="300" y="324" class="note">البلاطات والحوائط ±٢٠ مم · الكانات ±٢٠ مم · الشبك الملحوم ±٥ مم</text>
+<text x="300" y="346" class="note">وعدد الأسياخ في المتر مايقلش عن الرسومات التنفيذية</text>
+</svg>
