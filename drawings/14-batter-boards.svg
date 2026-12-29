@@ -39,9 +39,9 @@ text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D15
 <circle cx="452" cy="205" r="4.5" fill="#0D1526"/>
 <text x="212" y="84" class="lbl">لوح الخنزيرة</text>
 <text x="392" y="352" class="lbl">قائم مدقوق في الأرض</text>
+<line x1="432" y1="270" x2="432" y2="300" stroke="#9A6631" stroke-width="1.6" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="432" y="262" class="dim" text-anchor="middle" style="font-size:16px">الهامش</text>
 <text x="360" y="126" class="lbl" text-anchor="start">خيط المحور</text>
 <text x="158" y="176" class="lbl" text-anchor="end">مسمار المحور</text>
 <line x1="160" y1="181" x2="176" y2="200" stroke="#3C4658" stroke-width="1.2"/>
-<line x1="410" y1="296" x2="448" y2="296" stroke="#0D1526" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
-<text x="429" y="288" class="dim" text-anchor="middle" style="font-size:16px">الهامش</text>
 </svg>
