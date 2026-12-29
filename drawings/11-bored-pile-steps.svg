@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<pattern id="soil" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#9A6631" opacity="0.45"/><circle cx="8" cy="7" r="1" fill="#9A6631" opacity="0.45"/></pattern>
+<pattern id="conc" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8 L8 0" stroke="#0D1526" stroke-width="0.8" opacity="0.35"/></pattern>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+<marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A33A2A"/></marker>
+<marker id="a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2F6B4F"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+</style>
+<text x="300" y="26" class="ttl">خطوات تنفيذ خازوق حفر</text>
+<rect x="100" y="44" width="400" height="46" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="472" cy="67" r="13" fill="#0D1526"/>
+<text x="472" y="72" class="white" style="font-size:13px">١</text>
+<text x="292" y="64" class="bold" style="font-size:14px">تحديد المحور والموقع</text>
+<text x="292" y="82" class="sm">وضبط رأسية المثقاب</text>
+<line x1="300" y1="90" x2="300" y2="96" stroke="#9A6631" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="100" y="96" width="400" height="46" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="472" cy="119" r="13" fill="#0D1526"/>
+<text x="472" y="124" class="white" style="font-size:13px">٢</text>
+<text x="292" y="116" class="bold" style="font-size:14px">الحفر</text>
+<text x="292" y="134" class="sm">ببنتونايت أو كاسينج لو التربة مش متماسكة</text>
+<line x1="300" y1="142" x2="300" y2="148" stroke="#9A6631" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="100" y="148" width="400" height="46" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="472" cy="171" r="13" fill="#0D1526"/>
+<text x="472" y="176" class="white" style="font-size:13px">٣</text>
+<text x="292" y="168" class="bold" style="font-size:14px">تنظيف القاع</text>
+<text x="292" y="186" class="sm">من الرواسب قبل التسليح</text>
+<line x1="300" y1="194" x2="300" y2="200" stroke="#9A6631" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="100" y="200" width="400" height="46" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="472" cy="223" r="13" fill="#0D1526"/>
+<text x="472" y="228" class="white" style="font-size:13px">٤</text>
+<text x="292" y="220" class="bold" style="font-size:14px">تنزيل قفص التسليح</text>
+<text x="292" y="238" class="sm">بالأغطية والكراسي المطلوبة</text>
+<line x1="300" y1="246" x2="300" y2="252" stroke="#9A6631" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="100" y="252" width="400" height="46" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="472" cy="275" r="13" fill="#0D1526"/>
+<text x="472" y="280" class="white" style="font-size:13px">٥</text>
+<text x="292" y="272" class="bold" style="font-size:14px">الصب بماسورة تريمي</text>
+<text x="292" y="290" class="sm">من القاع لفوق وبدون انقطاع</text>
+<line x1="300" y1="298" x2="300" y2="304" stroke="#9A6631" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="100" y="304" width="400" height="46" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="472" cy="327" r="13" fill="#0D1526"/>
+<text x="472" y="332" class="white" style="font-size:13px">٦</text>
+<text x="292" y="324" class="bold" style="font-size:14px">تكسير رأس الخازوق</text>
+<text x="292" y="342" class="sm">لمنسوب القطع قبل ربطه بالقاعدة</text>
+<text x="300" y="368" class="lbl">أي خطوة بتتخطى، العيب بيبان بعد الصب ومش بيتصلح.</text>
+</svg>

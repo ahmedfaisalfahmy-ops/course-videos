@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+<marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A33A2A"/></marker>
+<marker id="a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2F6B4F"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+</style>
+<text x="300" y="26" class="ttl">نقل المحاور للأدوار: plumb مش قياس تراكمي</text>
+<rect x="80" y="250" width="440" height="10" fill="#0D1526" opacity="0.85"/>
+<text x="548" y="260" class="sm">دور ١</text>
+<rect x="80" y="190" width="440" height="10" fill="#0D1526" opacity="0.85"/>
+<text x="548" y="200" class="sm">دور ٢</text>
+<rect x="80" y="130" width="440" height="10" fill="#0D1526" opacity="0.85"/>
+<text x="548" y="140" class="sm">دور ٣</text>
+<rect x="80" y="70" width="440" height="10" fill="#0D1526" opacity="0.85"/>
+<text x="548" y="80" class="sm">دور ٤</text>
+<line x1="220" y1="256" x2="220" y2="66" stroke="#2F6B4F" stroke-width="2" stroke-dasharray="7 4" marker-end="url(#a4)"/>
+<text x="220" y="292" class="bold" style="fill:#2F6B4F;font-size:13px">شاقول (plumb)</text>
+<text x="220" y="310" class="sm" style="fill:#2F6B4F">نفس النقطة فوق كل دور</text>
+<line x1="380" y1="250" x2="392" y2="190" stroke="#A33A2A" stroke-width="1.8" marker-end="url(#a3)"/>
+<line x1="392" y1="190" x2="406" y2="130" stroke="#A33A2A" stroke-width="1.8" marker-end="url(#a3)"/>
+<line x1="406" y1="130" x2="422" y2="70" stroke="#A33A2A" stroke-width="1.8" marker-end="url(#a3)"/>
+<text x="430" y="292" class="bold" style="fill:#A33A2A;font-size:13px">قياس تراكمي</text>
+<text x="430" y="310" class="sm" style="fill:#A33A2A">الخطأ بيكبر دور ورا دور</text>
+<text x="300" y="342" class="lbl">المحور بيتنقل بالشاقول من نقطة مرجعية ثابتة، مش بقياس متر فوق متر.</text>
+</svg>

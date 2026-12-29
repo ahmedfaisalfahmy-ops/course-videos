@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+<marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A33A2A"/></marker>
+<marker id="a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2F6B4F"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+</style>
+<text x="300" y="26" class="ttl">من الروبير للمنسوب النسبي</text>
+<rect x="40" y="44" width="520" height="34" fill="#0D1526"/>
+<text x="480" y="66" class="white" style="font-size:13.5px">الخطوة</text>
+<text x="290" y="66" class="white" style="font-size:13.5px">القراءة</text>
+<text x="130" y="66" class="white" style="font-size:13.5px">بيتحسب إيه</text>
+<rect x="40" y="78" width="520" height="52" fill="#FFFFFF" stroke="#E7DCCC" stroke-width="0.8"/>
+<text x="480" y="109" class="bold" style="font-size:13px">الروبير</text>
+<text x="290" y="109" class="sm" style="font-size:12.5px">منسوب معروف</text>
+<text x="130" y="109" class="sm" style="font-size:12px">نقطة البداية</text>
+<rect x="40" y="130" width="520" height="52" fill="#FBF9F5" stroke="#E7DCCC" stroke-width="0.8"/>
+<text x="480" y="161" class="bold" style="font-size:13px">قراءة خلفية</text>
+<text x="290" y="161" class="sm" style="font-size:12.5px">قامة على الروبير</text>
+<text x="130" y="161" class="sm" style="font-size:12px">خط النظر = منسوب الروبير + القراءة</text>
+<rect x="40" y="182" width="520" height="52" fill="#FFFFFF" stroke="#E7DCCC" stroke-width="0.8"/>
+<text x="480" y="213" class="bold" style="font-size:13px">قراءة أمام</text>
+<text x="290" y="213" class="sm" style="font-size:12.5px">قامة على النقطة</text>
+<text x="130" y="213" class="sm" style="font-size:12px">منسوب النقطة = خط النظر − القراءة</text>
+<rect x="40" y="234" width="520" height="52" fill="#FBF9F5" stroke="#E7DCCC" stroke-width="0.8"/>
+<text x="480" y="265" class="bold" style="font-size:13px">إقفال</text>
+<text x="290" y="265" class="sm" style="font-size:12.5px">قامة على الروبير</text>
+<text x="130" y="265" class="sm" style="font-size:12px">الفرق بين أول وآخر قراءة = دقة الشغل</text>
+<text x="300" y="310" class="lbl">القراءة الخلفية بتفتح الحساب، وكل قراءة أمام بتقفل نقطة بمنسوبها.</text>
+<text x="300" y="332" class="sm">والإقفال على الروبير في الآخر هو اللي يقول الشغل صح ولا فيه خطأ.</text>
+<text x="300" y="356" class="lbl">والمنسوب النسبي هو الرقم اللي بتشتغل بيه في الموقع.</text>
+</svg>

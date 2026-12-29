@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<pattern id="soil" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#9A6631" opacity="0.45"/><circle cx="8" cy="7" r="1" fill="#9A6631" opacity="0.45"/></pattern>
+<pattern id="stone" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 6 L6 0 L12 6 L6 12 Z" fill="none" stroke="#9A6631" stroke-width="0.9" opacity="0.6"/></pattern>
+<pattern id="conc" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8 L8 0" stroke="#0D1526" stroke-width="0.8" opacity="0.35"/></pattern>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+</style>
+<text x="300" y="26" class="ttl">الفرق بين طبقة الإحلال وخرسانة النظافة</text>
+<rect x="60" y="46" width="220" height="238" rx="8" fill="#FBF9F5" stroke="#C08A4E" stroke-width="1.2"/>
+<text x="170" y="70" class="bold" style="font-size:14px">طبقة الإحلال (Hardcore)</text>
+<rect x="84" y="150" width="172" height="70" fill="url(#soil)" opacity="0.45"/>
+<rect x="84" y="128" width="172" height="22" fill="url(#stone)" stroke="#9A6631" stroke-width="0.8"/>
+<rect x="84" y="106" width="172" height="22" fill="url(#stone)" stroke="#9A6631" stroke-width="0.8"/>
+<rect x="84" y="84" width="172" height="22" fill="url(#stone)" stroke="#9A6631" stroke-width="0.8"/>
+<line x1="268" y1="84" x2="268" y2="150" stroke="#9A6631" stroke-width="1.2" marker-start="url(#a2)" marker-end="url(#a2)"/>
+<text x="170" y="200" class="sm">أحجار أو حصى مدموك على طبقات</text>
+<text x="170" y="222" class="sm">بيحسّن تربة ضعيفة أو محفورة زيادة</text>
+<text x="170" y="244" class="sm">الاستلام: دمك وكثافة ومنسوب</text>
+
+<rect x="320" y="46" width="220" height="238" rx="8" fill="#FBF9F5" stroke="#C08A4E" stroke-width="1.2"/>
+<text x="430" y="70" class="bold" style="font-size:14px">خرسانة النظافة (Blinding)</text>
+<rect x="344" y="150" width="172" height="70" fill="url(#soil)" opacity="0.45"/>
+<rect x="344" y="122" width="172" height="28" fill="url(#conc)" stroke="#0D1526" stroke-width="1.2"/>
+<text x="430" y="141" class="sm">خرسانة عادية</text>
+<text x="430" y="200" class="sm">بتتصب فوق التربة أو فوق الإحلال</text>
+<text x="430" y="222" class="sm">بتحمي المسلحة وتدي سطح مستوٍ</text>
+<text x="430" y="244" class="sm">الاستلام: سماكة ومنسوب واستواء</text>
+
+<text x="300" y="310" class="lbl">الاتنين بيتقال عليهم في الموقع «البشّة» — لكن الاستلام مختلف.</text>
+<text x="300" y="332" class="lbl">الإحلال بيحسّن التربة، والنظافة بتحمي المسلحة وبتضبط المنسوب.</text>
+<text x="300" y="356" class="sm">والاتنين هدفهم واحد: سطح شغل مستوٍ ونظيف، من غير مياه راكدة ولا طين.</text>
+</svg>

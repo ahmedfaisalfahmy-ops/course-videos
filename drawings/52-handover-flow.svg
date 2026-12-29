@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<pattern id="soil" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#9A6631" opacity="0.45"/><circle cx="8" cy="7" r="1" fill="#9A6631" opacity="0.45"/></pattern>
+<pattern id="mud" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 9 L9 0" stroke="#9A6631" stroke-width="1" opacity="0.4"/></pattern>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+<marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A33A2A"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+</style>
+<text x="300" y="26" class="ttl">من الروبير لخرسانة النظافة</text>
+<rect x="110" y="46" width="380" height="48" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="70" r="13" fill="#0D1526"/>
+<text x="466" y="75" class="white" style="font-size:13.5px">١</text>
+<text x="290" y="67" class="bold" style="font-size:14.5px">راجع الجسات</text>
+<text x="290" y="85" class="sm">نوع الطبقة عند المنسوب ومستوى المياه</text>
+<line x1="300" y1="94" x2="300" y2="100" stroke="#9A6631" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="110" y="100" width="380" height="48" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="124" r="13" fill="#0D1526"/>
+<text x="466" y="129" class="white" style="font-size:13.5px">٢</text>
+<text x="290" y="121" class="bold" style="font-size:14.5px">حدد الروبير</text>
+<text x="290" y="139" class="sm">ثابت، بعيد عن الحركة، ومنسوبه موثّق</text>
+<line x1="300" y1="148" x2="300" y2="154" stroke="#9A6631" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="110" y="154" width="380" height="48" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="178" r="13" fill="#0D1526"/>
+<text x="466" y="183" class="white" style="font-size:13.5px">٣</text>
+<text x="290" y="175" class="bold" style="font-size:14.5px">انقل المنسوب</text>
+<text x="290" y="193" class="sm">قراءة رجوع وأمام وإقفال على الروبير</text>
+<line x1="300" y1="202" x2="300" y2="208" stroke="#9A6631" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="110" y="208" width="380" height="48" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="232" r="13" fill="#0D1526"/>
+<text x="466" y="237" class="white" style="font-size:13.5px">٤</text>
+<text x="290" y="229" class="bold" style="font-size:14.5px">نضّف القاع</text>
+<text x="290" y="247" class="sm">مفككة وعضوية وطين لدن ومياه راكدة</text>
+<line x1="300" y1="256" x2="300" y2="262" stroke="#9A6631" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="110" y="262" width="380" height="48" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="286" r="13" fill="#0D1526"/>
+<text x="466" y="291" class="white" style="font-size:13.5px">٥</text>
+<text x="290" y="283" class="bold" style="font-size:14.5px">استلام مشترك بمحضر</text>
+<text x="290" y="301" class="sm">مع الاستشاري وقبل أي صب</text>
+<line x1="300" y1="310" x2="300" y2="316" stroke="#9A6631" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="110" y="316" width="380" height="48" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
+<circle cx="466" cy="340" r="13" fill="#0D1526"/>
+<text x="466" y="345" class="white" style="font-size:13.5px">٦</text>
+<text x="290" y="337" class="bold" style="font-size:14.5px">خرسانة النظافة</text>
+<text x="290" y="355" class="sm">بعد حساب سماكتها في منسوب الصب</text>
+<text x="300" y="366" class="lbl">نقطة مش ثابتة أو قراءة من غير إقفال = منسوب مش موثّق.</text>
+</svg>

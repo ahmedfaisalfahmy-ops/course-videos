@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.rt { text-anchor: end; direction: ltr; }
+</style>
+<text x="300" y="26" class="ttl">نقاط الاستلام والفك</text>
+<text x="512" y="58" class="bold" style="font-size:15px;fill:#2F6B4F">قبل الصب: استلام</text>
+<circle cx="536" cy="79" r="4" fill="#2F6B4F"/>
+<text x="520" y="84" class="rt sm" style="font-size:13px">الأبعاد والمنسوب مطابقين للرسومات</text>
+<circle cx="536" cy="109" r="4" fill="#2F6B4F"/>
+<text x="520" y="114" class="rt sm" style="font-size:13px">الشدة محكمة، مفيش فتحات تسريب مونة</text>
+<circle cx="536" cy="139" r="4" fill="#2F6B4F"/>
+<text x="520" y="144" class="rt sm" style="font-size:13px">الأوتاد والمدادات كافية للقواعد العميقة</text>
+<circle cx="536" cy="169" r="4" fill="#2F6B4F"/>
+<text x="520" y="174" class="rt sm" style="font-size:13px">منسوب أعلى الشدة هو منسوب الصب</text>
+<text x="196" y="58" class="bold" style="font-size:15px;fill:#A33A2A">بعد الصب: الفك</text>
+<circle cx="220" cy="79" r="4" fill="#A33A2A"/>
+<text x="204" y="84" class="rt sm" style="font-size:13px">بعد مقاومة كافية وحسب تعليمات الاستشاري</text>
+<circle cx="220" cy="109" r="4" fill="#A33A2A"/>
+<text x="204" y="114" class="rt sm" style="font-size:13px">بحرص عشان ما تتكسرش حواف الخرسانة</text>
+<circle cx="220" cy="139" r="4" fill="#A33A2A"/>
+<text x="204" y="144" class="rt sm" style="font-size:13px">تنضيف الخشب وتخزينه لإعادة الاستخدام</text>
+<line x1="300" y1="60" x2="300" y2="200" stroke="#E7DCCC" stroke-width="1.2"/>
+<text x="300" y="232" class="lbl">الشدة اللي بتتفتح أثناء الصب بتعمل تعشيش في الوش، واللي بتتفك بدري بتكسر الحواف.</text>
+<text x="300" y="256" class="sm">والفك مش قرار نجار: ميعاده من مقاومة الخرسانة وتعليمات الاستشاري.</text>
+</svg>

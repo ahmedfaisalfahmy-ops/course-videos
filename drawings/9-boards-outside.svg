@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<defs>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2F6B4F"/></marker>
+<marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#A33A2A"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl; }
+.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
+.lbl { font-size: 14px; fill: #3C4658; }
+.sm { font-size: 12.5px; fill: #3C4658; }
+.bold { font-weight: 700; }
+.white { fill: #FFFFFF; font-weight: 700; }
+</style>
+<text x="300" y="26" class="ttl">الخنزيرة بره الحفر ولا جوّه</text>
+<text x="440" y="52" class="bold" style="font-size:14.5px;fill:#2F6B4F">صح: بره حدود الحفر</text>
+<rect x="330" y="66" width="220" height="150" fill="#FBF9F5" stroke="#C08A4E" stroke-width="1.2"/>
+<rect x="380" y="96" width="120" height="90" fill="#FFFFFF" stroke="#0D1526" stroke-width="1.6" stroke-dasharray="6 3"/>
+<text x="440" y="146" class="sm">حدود الحفر</text>
+<line x1="352" y1="78" x2="528" y2="78" stroke="#9A6631" stroke-width="4"/>
+<line x1="352" y1="204" x2="528" y2="204" stroke="#9A6631" stroke-width="4"/>
+<line x1="352" y1="78" x2="352" y2="204" stroke="#9A6631" stroke-width="4"/>
+<line x1="528" y1="78" x2="528" y2="204" stroke="#9A6631" stroke-width="4"/>
+<circle cx="370" cy="78" r="3.4" fill="#0D1526"/>
+<circle cx="440" cy="78" r="3.4" fill="#0D1526"/>
+<circle cx="510" cy="78" r="3.4" fill="#0D1526"/>
+<circle cx="370" cy="204" r="3.4" fill="#0D1526"/>
+<circle cx="440" cy="204" r="3.4" fill="#0D1526"/>
+<circle cx="510" cy="204" r="3.4" fill="#0D1526"/>
+<line x1="370" y1="78" x2="370" y2="204" stroke="#0D1526" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="510" y1="78" x2="510" y2="204" stroke="#0D1526" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="440" y="234" class="sm" style="fill:#2F6B4F">تفضل سليمة طول الشغل</text>
+<text x="160" y="52" class="bold" style="font-size:14.5px;fill:#A33A2A">غلط: جوّه الحفر أو على خطه</text>
+<rect x="50" y="66" width="220" height="150" fill="#FBEFE6" stroke="#A33A2A" stroke-width="1.2"/>
+<rect x="70" y="76" width="180" height="130" fill="#FFFFFF" stroke="#0D1526" stroke-width="1.6" stroke-dasharray="6 3"/>
+<line x1="86" y1="88" x2="234" y2="88" stroke="#A33A2A" stroke-width="3.4"/>
+<line x1="86" y1="194" x2="234" y2="194" stroke="#A33A2A" stroke-width="3.4"/>
+<line x1="160" y1="150" x2="160" y2="182" stroke="#A33A2A" stroke-width="1.6" marker-end="url(#a3)"/>
+<text x="160" y="146" class="sm" style="fill:#A33A2A">بتقع مع أول حفر</text>
+<text x="160" y="234" class="sm" style="fill:#A33A2A">وترجع توقّع من غير روبير</text>
+<text x="300" y="272" class="lbl">الخنزيرة بتتحط بره حدود الحفر، والألواح مش على خط الحفر نفسه.</text>
+<text x="300" y="294" class="sm">وقريبة من شغلها: خنزيرة لكل بلوك، مش واحدة للمشروع كله.</text>
+<text x="300" y="322" class="lbl">ولو الموقع فيه حركة عربيات، الخنزيرة بتتغطى وبلون واضح عشان متتشالش مع المخلفات.</text>
+</svg>
