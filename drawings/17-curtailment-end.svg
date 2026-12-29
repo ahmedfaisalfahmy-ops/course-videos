@@ -22,10 +22,10 @@ text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D15
 <line x1="290" y1="222" x2="440" y2="222" stroke="#B3ADA3" stroke-width="1.2" stroke-dasharray="6 5"/>
 <text x="360" y="240" class="lbl">السيخ اتقطع هنا</text>
 <line x1="290" y1="76" x2="440" y2="76" stroke="#9A6631" stroke-width="1.6" marker-start="url(#a2)" marker-end="url(#a2)"/>
-<text x="365" y="66" class="dim">مكان التكسية <tspan direction="ltr" unicode-bidi="embed">±٢٥</tspan> مم</text>
+<text x="365" y="66" class="dim">مكان التكسية <tspan direction="ltr" unicode-bidi="bidi-override">±٢٥</tspan> مم</text>
 <line x1="70" y1="132" x2="120" y2="132" stroke="#9A6631" stroke-width="1.6" marker-start="url(#a2)" marker-end="url(#a2)"/>
-<text x="150" y="136" class="dim">الهابات <tspan direction="ltr" unicode-bidi="embed">±١٥</tspan> مم</text>
+<text x="150" y="136" class="dim">الهابات <tspan direction="ltr" unicode-bidi="bidi-override">±١٥</tspan> مم</text>
 <text x="300" y="300" class="note">التكسية بتتقاس بالشريط من وش الدعامة، مش بالعين</text>
-<text x="300" y="326" class="dim">المستمرة: <tspan direction="ltr" unicode-bidi="embed">±٢٥</tspan> مم · نهايات الأسياخ بالأطراف الخارجية: <tspan direction="ltr" unicode-bidi="embed">±١٥</tspan> مم</text>
+<text x="300" y="326" class="dim">المستمرة: <tspan direction="ltr" unicode-bidi="bidi-override">±٢٥</tspan> مم · نهايات الأسياخ بالأطراف الخارجية: <tspan direction="ltr" unicode-bidi="bidi-override">±١٥</tspan> مم</text>
 <text x="300" y="350" class="note">الطرف الحر حده أضيق لأن الهابات هي اللي بتنقل القوة للخرسانة</text>
 </svg>

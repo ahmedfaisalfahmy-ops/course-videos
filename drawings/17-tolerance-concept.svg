@@ -34,9 +34,9 @@ text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D15
 <text x="300" y="212" class="lbl">المقاس المطلوب</text>
 
 <line x1="150" y1="282" x2="450" y2="282" stroke="#9A6631" stroke-width="1.6" marker-start="url(#b2)" marker-end="url(#b2)"/>
-<text x="300" y="306" class="dim">عرض النطاق =<tspan direction="ltr" unicode-bidi="embed"> ٢</tspan> × التفاوت</text>
+<text x="300" y="306" class="dim">عرض النطاق =<tspan direction="ltr" unicode-bidi="bidi-override"> ٢</tspan> × التفاوت</text>
 
 <rect x="40" y="322" width="520" height="46" rx="5" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.2"/>
-<text x="300" y="342" class="lbl">مثال من جدول<tspan direction="ltr" unicode-bidi="embed"> ٩-١٠</tspan></text>
-<text x="300" y="362" class="lbl">عرض القطاع حتى<tspan direction="ltr" unicode-bidi="embed"> ٢٥٠</tspan> مم ← <tspan direction="ltr" unicode-bidi="embed">±١٥</tspan> مم</text>
+<text x="300" y="342" class="lbl">مثال من جدول ١٠</text>
+<text x="300" y="362" class="lbl">عرض القطاع حتى<tspan direction="ltr" unicode-bidi="bidi-override"> ٢٥٠</tspan> مم ← <tspan direction="ltr" unicode-bidi="bidi-override">±١٥</tspan> مم</text>
 </svg>

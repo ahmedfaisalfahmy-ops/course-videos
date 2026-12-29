@@ -18,11 +18,11 @@ text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D15
 <rect x="80" y="74" width="440" height="34" fill="#DCE3EA" stroke="#0D1526" stroke-width="1.8"/>
 <line x1="80" y1="126" x2="520" y2="126" stroke="#9A6631" stroke-width="1.6" marker-start="url(#c1)" marker-end="url(#c1)"/>
 <text x="300" y="148" class="dim">الطول</text>
-<text x="470" y="172" class="sm">حتى<tspan direction="ltr" unicode-bidi="embed"> ٣٫٠٠</tspan> م: <tspan direction="ltr" unicode-bidi="embed">±٣</tspan> مم</text>
-<text x="470" y="194" class="sm"><tspan direction="ltr" unicode-bidi="embed">٣٫٠٠–٤٫٥٠</tspan> م: <tspan direction="ltr" unicode-bidi="embed">±٥</tspan> مم</text>
-<text x="470" y="216" class="sm"><tspan direction="ltr" unicode-bidi="embed">٤٫٥٠–٦٫٠٠</tspan> م: <tspan direction="ltr" unicode-bidi="embed">±٦</tspan> مم</text>
-<text x="180" y="172" class="sm">كل<tspan direction="ltr" unicode-bidi="embed"> ٦٫٠٠</tspan> م إضافية: <tspan direction="ltr" unicode-bidi="embed">±٦</tspan> مم</text>
-<text x="180" y="194" class="sm">أكبر من<tspan direction="ltr" unicode-bidi="embed"> ١٨٫٠٠</tspan> م: <tspan direction="ltr" unicode-bidi="embed">±٢٠</tspan> مم</text>
+<text x="470" y="172" class="sm">حتى<tspan direction="ltr" unicode-bidi="bidi-override"> ٣٫٠٠</tspan> م: <tspan direction="ltr" unicode-bidi="bidi-override">±٣</tspan> مم</text>
+<text x="470" y="194" class="sm"><tspan direction="ltr" unicode-bidi="bidi-override">٣٫٠٠</tspan> إلى <tspan direction="ltr" unicode-bidi="bidi-override">٤٫٥٠</tspan> م: <tspan direction="ltr" unicode-bidi="bidi-override">±٥</tspan> مم</text>
+<text x="470" y="216" class="sm"><tspan direction="ltr" unicode-bidi="bidi-override">٤٫٥٠</tspan> إلى <tspan direction="ltr" unicode-bidi="bidi-override">٦٫٠٠</tspan> م: <tspan direction="ltr" unicode-bidi="bidi-override">±٦</tspan> مم</text>
+<text x="180" y="172" class="sm">كل<tspan direction="ltr" unicode-bidi="bidi-override"> ٦٫٠٠</tspan> م إضافية: <tspan direction="ltr" unicode-bidi="bidi-override">±٦</tspan> مم</text>
+<text x="180" y="194" class="sm">أكبر من<tspan direction="ltr" unicode-bidi="bidi-override"> ١٨٫٠٠</tspan> م: <tspan direction="ltr" unicode-bidi="bidi-override">±٢٠</tspan> مم</text>
 
 <line x1="60" y1="234" x2="540" y2="234" stroke="#E6DACB" stroke-width="1"/>
 
@@ -32,8 +32,8 @@ text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D15
 <line x1="288" y1="276" x2="288" y2="352" stroke="#9A6631" stroke-width="1.4" marker-start="url(#c1)" marker-end="url(#c1)"/>
 <text x="195" y="368" class="lbl">العرض</text>
 <text x="322" y="316" class="lbl">السُمك</text>
-<text x="470" y="286" class="sm">حتى<tspan direction="ltr" unicode-bidi="embed"> ١٥٠</tspan> مم: <tspan direction="ltr" unicode-bidi="embed">±٣</tspan> مم</text>
-<text x="470" y="308" class="sm"><tspan direction="ltr" unicode-bidi="embed">١٥٠–٤٥٠</tspan> مم: <tspan direction="ltr" unicode-bidi="embed">±٥</tspan> مم</text>
-<text x="470" y="330" class="sm"><tspan direction="ltr" unicode-bidi="embed">٤٥٠–٩٠٠</tspan> مم: <tspan direction="ltr" unicode-bidi="embed">±٦</tspan> مم</text>
-<text x="470" y="352" class="sm">أكبر من<tspan direction="ltr" unicode-bidi="embed"> ٩٠٠</tspan> مم: <tspan direction="ltr" unicode-bidi="embed">±١٠</tspan> مم</text>
+<text x="470" y="286" class="sm">حتى<tspan direction="ltr" unicode-bidi="bidi-override"> ١٥٠</tspan> مم: <tspan direction="ltr" unicode-bidi="bidi-override">±٣</tspan> مم</text>
+<text x="470" y="308" class="sm"><tspan direction="ltr" unicode-bidi="bidi-override">١٥٠</tspan> إلى <tspan direction="ltr" unicode-bidi="bidi-override">٤٥٠</tspan> مم: <tspan direction="ltr" unicode-bidi="bidi-override">±٥</tspan> مم</text>
+<text x="470" y="330" class="sm"><tspan direction="ltr" unicode-bidi="bidi-override">٤٥٠</tspan> إلى <tspan direction="ltr" unicode-bidi="bidi-override">٩٠٠</tspan> مم: <tspan direction="ltr" unicode-bidi="bidi-override">±٦</tspan> مم</text>
+<text x="470" y="352" class="sm">أكبر من<tspan direction="ltr" unicode-bidi="bidi-override"> ٩٠٠</tspan> مم: <tspan direction="ltr" unicode-bidi="bidi-override">±١٠</tspan> مم</text>
 </svg>

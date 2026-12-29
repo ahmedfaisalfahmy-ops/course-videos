@@ -26,10 +26,10 @@ text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D15
 <line x1="344" y1="176" x2="392" y2="176" stroke="#9A6631" stroke-width="1.4" marker-start="url(#a2)" marker-end="url(#a2)"/>
 <line x1="412" y1="176" x2="460" y2="176" stroke="#9A6631" stroke-width="1.4" marker-start="url(#a2)" marker-end="url(#a2)"/>
 <text x="300" y="198" class="dim">المسافة بين الأسياخ</text>
-<text x="300" y="232" class="note">الحد الأدنى: قطر السيخ · أو<tspan direction="ltr" unicode-bidi="embed"> ١٫٥</tspan> المقاس الاعتباري الأكبر للركام · أو<tspan direction="ltr" unicode-bidi="embed"> ٢٥</tspan> مم</text>
-<text x="300" y="258" class="dim">تماثل التوزيع: <tspan direction="ltr" unicode-bidi="embed">±٥</tspan> مم</text>
+<text x="300" y="232" class="note">الحد الأدنى: قطر السيخ · أو<tspan direction="ltr" unicode-bidi="bidi-override"> ١٫٥</tspan> المقاس الاعتباري الأكبر للركام · أو<tspan direction="ltr" unicode-bidi="bidi-override"> ٢٥</tspan> مم</text>
+<text x="300" y="258" class="dim">تماثل التوزيع: <tspan direction="ltr" unicode-bidi="bidi-override">±٥</tspan> مم</text>
 <rect x="80" y="276" width="440" height="80" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.4"/>
 <text x="300" y="300" class="dim">التفاوت في المسافات</text>
-<text x="300" y="324" class="note">البلاطات والحوائط <tspan direction="ltr" unicode-bidi="embed">±٢٠</tspan> مم · الكانات <tspan direction="ltr" unicode-bidi="embed">±٢٠</tspan> مم · الشبك الملحوم <tspan direction="ltr" unicode-bidi="embed">±٥</tspan> مم</text>
+<text x="300" y="324" class="note">البلاطات والحوائط <tspan direction="ltr" unicode-bidi="bidi-override">±٢٠</tspan> مم · الكانات <tspan direction="ltr" unicode-bidi="bidi-override">±٢٠</tspan> مم · الشبك الملحوم <tspan direction="ltr" unicode-bidi="bidi-override">±٥</tspan> مم</text>
 <text x="300" y="346" class="note">وعدد الأسياخ في المتر مايقلش عن الرسومات التنفيذية</text>
 </svg>

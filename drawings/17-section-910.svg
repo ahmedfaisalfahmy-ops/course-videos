@@ -12,7 +12,7 @@ text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D15
 .ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
 .note { font-size: 14px; fill: #3C4658; }
 </style>
-<text x="300" y="26" class="ttl">مقطع قطاع: أبعاد جدول<tspan direction="ltr" unicode-bidi="embed"> ٩-١٠</tspan></text>
+<text x="300" y="26" class="ttl">مقطع قطاع: أبعاد جدول ١٠</text>
 <text x="165" y="84" class="lbl">الأبعاد المسموح التفاوت فيها</text>
 <rect x="70" y="96" width="190" height="174" fill="#DCE3EA" stroke="#0D1526" stroke-width="2"/>
 <rect x="80" y="106" width="170" height="154" fill="none" stroke="#B3ADA3" stroke-width="1" stroke-dasharray="6 5"/>
@@ -22,20 +22,20 @@ text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D15
 <circle cx="222" cy="248" r="6" fill="#C08A4E" stroke="#9A6631" stroke-width="1.4"/>
 <line x1="278" y1="96" x2="278" y2="270" stroke="#9A6631" stroke-width="1.6" marker-start="url(#a2)" marker-end="url(#a2)"/>
 <text x="302" y="188" class="dim" transform="rotate(-90 302 188)">سُمك القطاع</text>
-<text x="300" y="300" class="dim">هـ: المسموح للمقاس المقابل + تفاوت إضافي <tspan direction="ltr" unicode-bidi="embed">±١٠</tspan> مم</text>
+<text x="300" y="300" class="dim">هـ: المسموح للمقاس المقابل + تفاوت إضافي <tspan direction="ltr" unicode-bidi="bidi-override">±١٠</tspan> مم</text>
 <line x1="70" y1="322" x2="260" y2="322" stroke="#9A6631" stroke-width="1.6" marker-start="url(#a2)" marker-end="url(#a2)"/>
 <text x="165" y="344" class="dim">عرض القطاع</text>
 <rect x="352" y="86" width="220" height="152" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.4"/>
-<text x="462" y="110" class="dim">جدول<tspan direction="ltr" unicode-bidi="embed"> ٩-١٠</tspan></text>
-<text x="548" y="132" class="note">حتى<tspan direction="ltr" unicode-bidi="embed"> ٢٥٠</tspan> مم</text>
-<text x="404" y="132" class="note">أكبر من<tspan direction="ltr" unicode-bidi="embed"> ٢٥٠</tspan></text>
-<text x="548" y="158" class="note">أ: <tspan direction="ltr" unicode-bidi="embed">±١٥</tspan> مم</text>
-<text x="436" y="158" class="note"><tspan direction="ltr" unicode-bidi="embed">±٢٥</tspan> مم</text>
-<text x="548" y="178" class="note">ب: <tspan direction="ltr" unicode-bidi="embed">±١٠</tspan> مم</text>
-<text x="436" y="178" class="note"><tspan direction="ltr" unicode-bidi="embed">±١٥</tspan> مم</text>
-<text x="548" y="198" class="note">ج: <tspan direction="ltr" unicode-bidi="embed">±٨</tspan> مم</text>
-<text x="436" y="198" class="note"><tspan direction="ltr" unicode-bidi="embed">±١٢</tspan> مم</text>
-<text x="548" y="218" class="note">د: <tspan direction="ltr" unicode-bidi="embed">±٨</tspan> مم</text>
-<text x="436" y="218" class="note"><tspan direction="ltr" unicode-bidi="embed">±١٢</tspan> مم</text>
+<text x="462" y="110" class="dim">جدول ١٠</text>
+<text x="548" y="132" class="note">حتى<tspan direction="ltr" unicode-bidi="bidi-override"> ٢٥٠</tspan> مم</text>
+<text x="404" y="132" class="note">أكبر من<tspan direction="ltr" unicode-bidi="bidi-override"> ٢٥٠</tspan></text>
+<text x="548" y="158" class="note">أ: <tspan direction="ltr" unicode-bidi="bidi-override">±١٥</tspan> مم</text>
+<text x="436" y="158" class="note"><tspan direction="ltr" unicode-bidi="bidi-override">±٢٥</tspan> مم</text>
+<text x="548" y="178" class="note">ب: <tspan direction="ltr" unicode-bidi="bidi-override">±١٠</tspan> مم</text>
+<text x="436" y="178" class="note"><tspan direction="ltr" unicode-bidi="bidi-override">±١٥</tspan> مم</text>
+<text x="548" y="198" class="note">ج: <tspan direction="ltr" unicode-bidi="bidi-override">±٨</tspan> مم</text>
+<text x="436" y="198" class="note"><tspan direction="ltr" unicode-bidi="bidi-override">±١٢</tspan> مم</text>
+<text x="548" y="218" class="note">د: <tspan direction="ltr" unicode-bidi="bidi-override">±٨</tspan> مم</text>
+<text x="436" y="218" class="note"><tspan direction="ltr" unicode-bidi="bidi-override">±١٢</tspan> مم</text>
 <text x="300" y="370" class="note">أرقام تفاوت في المقاسات، بتتقاس قبل الصب</text>
 </svg>

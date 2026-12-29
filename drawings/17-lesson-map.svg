@@ -12,25 +12,25 @@ text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D15
 <text x="300" y="30" class="ttl">خريطة الدرس: تلات مجموعات أرقام</text>
 
 <rect x="386" y="52" width="186" height="152" rx="8" fill="#FBF7F1" stroke="#C08A4E" stroke-width="1.4"/>
-<text x="479" y="80" class="box">جدول<tspan direction="ltr" unicode-bidi="embed"> ٩-١٠</tspan></text>
+<text x="479" y="80" class="box">جدول ١٠</text>
 <text x="479" y="104" class="sm">أبعاد الحديد في المقطع</text>
 <text x="479" y="128" class="sm">أ، ب، ج، د، هـ</text>
-<text x="479" y="156" class="num"><tspan direction="ltr" unicode-bidi="embed">٥</tspan></text>
-<text x="479" y="178" class="sm">بنود · صفحة<tspan direction="ltr" unicode-bidi="embed"> ٩-٢٣</tspan></text>
+<text x="479" y="156" class="num"><tspan direction="ltr" unicode-bidi="bidi-override">٥</tspan></text>
+<text x="479" y="178" class="sm">بنود · صفحة ٢٣</text>
 
 <rect x="207" y="52" width="172" height="152" rx="8" fill="#FBF7F1" stroke="#C08A4E" stroke-width="1.4"/>
-<text x="293" y="80" class="box">بند<tspan direction="ltr" unicode-bidi="embed"> ٢</tspan></text>
+<text x="293" y="80" class="box">بند<tspan direction="ltr" unicode-bidi="bidi-override"> ٢</tspan></text>
 <text x="293" y="104" class="sm">ترتيب أسياخ التسليح</text>
 <text x="293" y="128" class="sm">أ … و</text>
-<text x="293" y="156" class="num"><tspan direction="ltr" unicode-bidi="embed">٦</tspan></text>
-<text x="293" y="178" class="sm">فروع · صفحة<tspan direction="ltr" unicode-bidi="embed"> ٩-٢٣</tspan></text>
+<text x="293" y="156" class="num"><tspan direction="ltr" unicode-bidi="bidi-override">٦</tspan></text>
+<text x="293" y="178" class="sm">فروع · صفحة ٢٣</text>
 
 <rect x="28" y="52" width="172" height="152" rx="8" fill="#FBF7F1" stroke="#C08A4E" stroke-width="1.4"/>
-<text x="114" y="80" class="box">بند<tspan direction="ltr" unicode-bidi="embed"> سابقة الصب</tspan></text>
+<text x="114" y="80" class="box">بند سابقة الصب</text>
 <text x="114" y="104" class="sm">العناصر سابقة الصب</text>
 <text x="114" y="128" class="sm">أ … د</text>
-<text x="114" y="156" class="num"><tspan direction="ltr" unicode-bidi="embed">٤</tspan></text>
-<text x="114" y="178" class="sm">بنود · صفحة<tspan direction="ltr" unicode-bidi="embed"> ٩-٢٤</tspan></text>
+<text x="114" y="156" class="num"><tspan direction="ltr" unicode-bidi="bidi-override">٤</tspan></text>
+<text x="114" y="178" class="sm">بنود · صفحة ٢٤</text>
 
 <text x="300" y="236" class="sm">كل رقم هنا بالنص الحرفي من نسخة الكود</text>
 <text x="300" y="262" class="sm">والحالة اللي البند مش ذاكرها بنكتبها «غير مُدرج»</text>

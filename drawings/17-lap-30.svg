@@ -12,15 +12,15 @@ text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D15
 .ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
 .note { font-size: 14px; fill: #3C4658; }
 </style>
-<text x="300" y="26" class="ttl">وصلة التربيطة مقابل<tspan direction="ltr" unicode-bidi="embed"> ٣٠</tspan>٪</text>
+<text x="300" y="26" class="ttl">وصلة التربيطة مقابل<tspan direction="ltr" unicode-bidi="bidi-override"> ٣٠</tspan>٪</text>
 <line x1="80" y1="140" x2="360" y2="140" stroke="#C08A4E" stroke-width="9"/>
 <line x1="240" y1="180" x2="520" y2="180" stroke="#C08A4E" stroke-width="9"/>
 <line x1="240" y1="110" x2="360" y2="110" stroke="#9A6631" stroke-width="1.6" marker-start="url(#a2)" marker-end="url(#a2)"/>
 <text x="300" y="100" class="dim">طول الوصلة</text>
 <line x1="360" y1="210" x2="430" y2="210" stroke="#0D1526" stroke-width="1.6" marker-start="url(#a1)" marker-end="url(#a1)"/>
-<text x="396" y="232" class="dim"><tspan direction="ltr" unicode-bidi="embed">٣٠</tspan>٪</text>
-<text x="300" y="272" class="note">التفاوت في طول الوصلة أو الشارة مايزيدش عن<tspan direction="ltr" unicode-bidi="embed"> ٣٠</tspan>٪ من طولها</text>
+<text x="396" y="232" class="dim"><tspan direction="ltr" unicode-bidi="bidi-override">٣٠</tspan>٪</text>
+<text x="300" y="272" class="note">التفاوت في طول الوصلة أو الشارة مايزيدش عن<tspan direction="ltr" unicode-bidi="bidi-override"> ٣٠</tspan>٪ من طولها</text>
 <rect x="80" y="292" width="440" height="62" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.4"/>
-<text x="300" y="316" class="dim"><tspan direction="ltr" unicode-bidi="embed">٣٠</tspan>٪ سقف مش هدف</text>
-<text x="300" y="338" class="note">الوصلة بتتنفذ بطولها المحدد في الرسومات، والتقصير لحد<tspan direction="ltr" unicode-bidi="embed"> ٣٠</tspan>٪ هو أقصى ما يسمح بيه البند</text>
+<text x="300" y="316" class="dim"><tspan direction="ltr" unicode-bidi="bidi-override">٣٠</tspan>٪ سقف مش هدف</text>
+<text x="300" y="338" class="note">الوصلة بتتنفذ بطولها المحدد في الرسومات، والتقصير لحد<tspan direction="ltr" unicode-bidi="bidi-override"> ٣٠</tspan>٪ هو أقصى ما يسمح بيه البند</text>
 </svg>
