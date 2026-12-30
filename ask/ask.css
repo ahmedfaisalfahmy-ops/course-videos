@@ -14,7 +14,7 @@ body{
   margin:0; padding:0; background:var(--page); color:var(--ink);
   font-family:var(--font); font-size:15px; line-height:1.65;
   -webkit-font-smoothing:antialiased; -webkit-text-size-adjust:100%; text-size-adjust:100%;
-  width:100%; max-width:100%; height:100vh; height:100dvh;
+  width:100%; max-width:100%; height:100vh; height:100dvh; height:var(--app-h, 100dvh);
   display:flex; flex-direction:column; overflow:hidden; overflow-x:hidden;
   overscroll-behavior:none; touch-action:pan-y;
 }
@@ -28,7 +28,7 @@ body{
   border-bottom:1px solid rgba(192,138,78,.35);
   display:flex; flex-direction:column; gap:5px;
 }
-.ap-head-row,.ap-head-sub{width:100%; max-width:760px; margin-inline:auto}
+.ap-head-row,.ap-head-sub{width:100%; max-width:100%; margin-inline:auto}
 .ap-head-row{display:flex; align-items:center; gap:9px}
 .ap-back{
   flex:0 0 auto; width:32px; height:32px; border-radius:50%;
@@ -48,7 +48,7 @@ body{
 .ap-newchat svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .ap-newchat:active{background:rgba(255,255,255,.12)}
 .ap-head-sub{
-  display:flex; align-items:center; gap:8px; padding-inline-start:41px;
+  display:flex; align-items:center; gap:8px; padding-inline-start:41px; min-width:0;
   font-size:11px; color:rgba(251,247,240,.72);
   white-space:nowrap; overflow:hidden;
 }
@@ -62,7 +62,7 @@ body{
 /* ---------- thread ---------- */
 .ap-main{
   flex:1 1 auto; display:flex; flex-direction:column; min-height:0; overflow:hidden;
-  width:100%; max-width:760px; margin:0 auto; touch-action:pan-y;
+  width:100%; max-width:100%; margin:0; touch-action:pan-y;
 }
 .ap-thread{
   flex:1 1 auto; min-height:0; overflow-y:auto; overscroll-behavior:contain;
@@ -70,13 +70,13 @@ body{
   padding:14px 12px 6px; display:flex; flex-direction:column; gap:10px;
 }
 .ap-thread::before{content:""; flex:1 1 auto; min-height:0}
-.ap-msg{display:flex; max-width:100%; animation:ap-in .18s ease}
+.ap-msg{display:flex; max-width:100%; min-width:0; animation:ap-in .18s ease}
 .ap-msg.is-bot{justify-content:flex-end}
 .ap-msg.is-user{justify-content:flex-start}
 @keyframes ap-in{from{opacity:0; transform:translateY(4px)}to{opacity:1; transform:none}}
 .ap-bubble{
-  position:relative; max-width:86%; padding:10px 13px; border-radius:16px;
-  font-size:14.5px; line-height:1.7; white-space:pre-wrap; word-break:break-word;
+  position:relative; max-width:86%; min-width:0; box-sizing:border-box; padding:10px 13px; border-radius:16px;
+  font-size:14.5px; line-height:1.7; white-space:pre-wrap; overflow-wrap:anywhere; word-break:break-word;
 }
 .ap-msg.is-bot .ap-bubble{
   background:#fff; color:var(--ink); border:1px solid var(--hair);
@@ -114,7 +114,9 @@ body{
 .ap-suggests:empty{display:none}
 .ap-chip{
   display:flex; align-items:center; justify-content:space-between; gap:8px;
-  width:100%; font:inherit; font-size:13px; line-height:1.4; text-align:right;
+  width:100%; max-width:100%; min-width:0; box-sizing:border-box;
+  white-space:normal; overflow-wrap:anywhere; word-break:break-word;
+  font:inherit; font-size:13px; line-height:1.4; text-align:right;
   padding:9px 12px; border-radius:11px; cursor:pointer;
   background:#fff; color:var(--navy-2); border:1px solid var(--line);
   box-shadow:0 1px 2px rgba(77,53,51,.04);
@@ -180,8 +182,6 @@ body{
   #input{max-height:84px}
   .ap-note{display:none}
 }
-@media (min-width:720px) and (pointer:fine){
-  body{background:#f2efe9}
   .ap-main{background:var(--page); border-inline:1px solid var(--hair-2); min-height:0; height:100%}
   .ap-bubble{max-width:70%; font-size:15px}
 }

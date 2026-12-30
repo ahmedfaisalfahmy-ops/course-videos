@@ -31,8 +31,28 @@ function el(tag, cls, text) {
 }
 
 function scrollDown() {
-  thread.scrollTop = thread.scrollHeight;
+  requestAnimationFrame(() => {
+    thread.scrollTop = thread.scrollHeight;
+    requestAnimationFrame(() => { thread.scrollTop = thread.scrollHeight; });
+  });
 }
+
+/* ---------- viewport / keyboard ---------- */
+const vv = window.visualViewport;
+function setAppHeight() {
+  const h = vv && vv.height ? vv.height : window.innerHeight;
+  if (h > 0) document.documentElement.style.setProperty('--app-h', Math.round(h) + 'px');
+}
+let vvTimer;
+function onViewportChange() {
+  clearTimeout(vvTimer);
+  vvTimer = setTimeout(() => { setAppHeight(); scrollDown(); }, 60);
+}
+setAppHeight();
+if (vv) { vv.addEventListener('resize', onViewportChange); vv.addEventListener('scroll', onViewportChange); }
+window.addEventListener('resize', onViewportChange);
+window.addEventListener('orientationchange', onViewportChange);
+window.addEventListener('load', () => { setAppHeight(); scrollDown(); });
 
 function humanSize(b) {
   if (b < 1024) return b + ' B';
@@ -154,6 +174,7 @@ function autoGrow() {
   input.style.height = Math.min(input.scrollHeight, 120) + 'px';
 }
 input.addEventListener('input', autoGrow);
+input.addEventListener('focus', () => setTimeout(() => { setAppHeight(); scrollDown(); }, 300));
 input.addEventListener('keydown', (e) => {
   if (e.key === 'Enter' && !e.shiftKey) {
     e.preventDefault();
