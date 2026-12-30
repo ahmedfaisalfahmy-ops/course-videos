@@ -1,0 +1,28 @@
+/* مدخل قسم «أسأل استشاري التنفيذ» على الصفحة الرئيسية للمنصة */
+.ask-entry{
+  position:fixed; z-index:2147483000;
+  inset-inline:0; bottom:calc(env(safe-area-inset-bottom) + 12px);
+  width:max-content; max-width:calc(100% - 24px); margin-inline:auto;
+  display:inline-flex; align-items:center; gap:8px;
+  padding:10px 16px; border-radius:999px;
+  font-family:"GT America",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"Noto Sans Arabic",Arial,sans-serif;
+  font-size:13.5px; font-weight:700; line-height:1; text-decoration:none;
+  color:#fbf7f0;
+  background:linear-gradient(160deg,#1e3145,#13222f 55%,#0b1621);
+  border:1px solid rgba(192,138,78,.55);
+  box-shadow:0 6px 18px rgba(11,22,33,.28),0 1px 0 rgba(255,255,255,.06) inset;
+  -webkit-tap-highlight-color:transparent;
+}
+.ask-entry:active{transform:translateY(1px)}
+.ask-entry svg{
+  width:17px; height:17px; flex:0 0 auto;
+  fill:none; stroke:#d69b5b; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round;
+}
+.ask-entry .ask-entry-dot{
+  width:6px; height:6px; border-radius:50%; background:#c08a4e; flex:0 0 auto;
+}
+/* مساحة تحت الفوتر عشان الزرار ميغطّيش الاسم */
+.tc-brand-bottom{padding-bottom:84px !important}
+@media (min-width:720px){
+  .ask-entry{inset-inline:auto 18px; margin-inline:0; bottom:18px; font-size:14px; padding:11px 18px}
+}
