@@ -1,35 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 560" width="1400" height="560">
 <defs>
-<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0D1526"/></marker>
-<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A6631"/></marker>
 </defs>
 <rect width="100%" height="100%" fill="#ffffff"/>
 <style>
-text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 16px; text-anchor: middle; direction: rtl;
-        paint-order: stroke; stroke: #ffffff; stroke-width: 3.2px; stroke-linejoin: round; }
-.lbl { font-size: 15px; fill: #3C4658; }
-.dim { fill: #9A6631; font-size: 15px; font-weight: 700; }
-.ttl { font-size: 19px; font-weight: 700; fill: #0D1526; }
-.note { font-size: 14px; fill: #3C4658; }
+text { font-family: Noto Naskh Arabic, Noto Sans Arabic, sans-serif; fill: #0D1526; font-size: 38px; text-anchor: middle; direction: rtl;
+        paint-order: stroke; stroke: #ffffff; stroke-width: 5px; stroke-linejoin: round; }
+.dim { fill: #9A6631; font-size: 44px; font-weight: 700; }
+.note { font-size: 36px; fill: #26303F; }
 </style>
-<text x="300" y="26" class="ttl">توزيع الأسياخ والمسافات</text>
-<rect x="80" y="70" width="440" height="110" fill="#DCE3EA" stroke="#0D1526" stroke-width="2"/>
-<circle cx="130" cy="150" r="8" fill="#C08A4E" stroke="#9A6631" stroke-width="1.4"/>
-<circle cx="198" cy="150" r="8" fill="#C08A4E" stroke="#9A6631" stroke-width="1.4"/>
-<circle cx="266" cy="150" r="8" fill="#C08A4E" stroke="#9A6631" stroke-width="1.4"/>
-<circle cx="334" cy="150" r="8" fill="#C08A4E" stroke="#9A6631" stroke-width="1.4"/>
-<circle cx="402" cy="150" r="8" fill="#C08A4E" stroke="#9A6631" stroke-width="1.4"/>
-<circle cx="470" cy="150" r="8" fill="#C08A4E" stroke="#9A6631" stroke-width="1.4"/>
-<line x1="140" y1="176" x2="188" y2="176" stroke="#9A6631" stroke-width="1.4" marker-start="url(#a2)" marker-end="url(#a2)"/>
-<line x1="208" y1="176" x2="256" y2="176" stroke="#9A6631" stroke-width="1.4" marker-start="url(#a2)" marker-end="url(#a2)"/>
-<line x1="276" y1="176" x2="324" y2="176" stroke="#9A6631" stroke-width="1.4" marker-start="url(#a2)" marker-end="url(#a2)"/>
-<line x1="344" y1="176" x2="392" y2="176" stroke="#9A6631" stroke-width="1.4" marker-start="url(#a2)" marker-end="url(#a2)"/>
-<line x1="412" y1="176" x2="460" y2="176" stroke="#9A6631" stroke-width="1.4" marker-start="url(#a2)" marker-end="url(#a2)"/>
-<text x="300" y="198" class="dim">المسافة بين الأسياخ</text>
-<text x="300" y="232" class="note">الحد الأدنى: قطر السيخ · أو<tspan direction="ltr" unicode-bidi="bidi-override"> ١٫٥</tspan> المقاس الاعتباري الأكبر للركام · أو<tspan direction="ltr" unicode-bidi="bidi-override"> ٢٥</tspan> مم</text>
-<text x="300" y="258" class="dim">تماثل التوزيع: <tspan direction="ltr" unicode-bidi="bidi-override">±٥</tspan> مم</text>
-<rect x="80" y="276" width="440" height="80" rx="6" fill="#F8F4EE" stroke="#C08A4E" stroke-width="1.4"/>
-<text x="300" y="300" class="dim">التفاوت في المسافات</text>
-<text x="300" y="324" class="note">البلاطات والحوائط <tspan direction="ltr" unicode-bidi="bidi-override">±٢٠</tspan> مم · الكانات <tspan direction="ltr" unicode-bidi="bidi-override">±٢٠</tspan> مم · الشبك الملحوم <tspan direction="ltr" unicode-bidi="bidi-override">±٥</tspan> مم</text>
-<text x="300" y="346" class="note">وعدد الأسياخ في المتر مايقلش عن الرسومات التنفيذية</text>
+
+<text x="700" y="24" class="ttl">توزيع الأسياخ والمسافات</text>
+<rect x="60" y="40" width="1280" height="200" fill="#DCE3EA" stroke="#0D1526" stroke-width="3"/>
+<circle cx="180" cy="140" r="20" fill="#C08A4E" stroke="#9A6631" stroke-width="2"/>
+<circle cx="392" cy="140" r="20" fill="#C08A4E" stroke="#9A6631" stroke-width="2"/>
+<circle cx="604" cy="140" r="20" fill="#C08A4E" stroke="#9A6631" stroke-width="2"/>
+<circle cx="816" cy="140" r="20" fill="#C08A4E" stroke="#9A6631" stroke-width="2"/>
+<circle cx="1028" cy="140" r="20" fill="#C08A4E" stroke="#9A6631" stroke-width="2"/>
+<circle cx="1240" cy="140" r="20" fill="#C08A4E" stroke="#9A6631" stroke-width="2"/>
+
+<line x1="202" y1="196" x2="370" y2="196" stroke="#9A6631" stroke-width="3" marker-start="url(#a2)" marker-end="url(#a2)"/>
+<line x1="414" y1="196" x2="582" y2="196" stroke="#9A6631" stroke-width="3" marker-start="url(#a2)" marker-end="url(#a2)"/>
+<line x1="626" y1="196" x2="794" y2="196" stroke="#9A6631" stroke-width="3" marker-start="url(#a2)" marker-end="url(#a2)"/>
+<line x1="838" y1="196" x2="1006" y2="196" stroke="#9A6631" stroke-width="3" marker-start="url(#a2)" marker-end="url(#a2)"/>
+<line x1="1050" y1="196" x2="1218" y2="196" stroke="#9A6631" stroke-width="3" marker-start="url(#a2)" marker-end="url(#a2)"/>
+
+<text x="700" y="300" class="dim" style="font-size:34px;font-weight:700">المسافة بين الأسياخ</text>
+<text x="700" y="348" class="note" style="font-size:30px">الحد الأدنى: قطر السيخ · أو<tspan direction="ltr" unicode-bidi="bidi-override"> ١٫٥</tspan> المقاس الاعتباري الأكبر للركام · أو<tspan direction="ltr" unicode-bidi="bidi-override"> ٢٥</tspan> مم</text>
+<text x="700" y="392" class="dim" style="font-size:34px;font-weight:700">تماثل التوزيع: <tspan direction="ltr" unicode-bidi="bidi-override">±٥</tspan> مم</text>
+
+<rect x="60" y="430" width="1280" height="160" rx="10" fill="#F8F4EE" stroke="#C08A4E" stroke-width="2.5"/>
+<text x="700" y="472" class="dim" style="font-size:34px;font-weight:700">التفاوت في المسافات</text>
+<text x="700" y="516" class="note" style="font-size:30px">البلاطات والحوائط <tspan direction="ltr" unicode-bidi="bidi-override">±٢٠</tspan> مم · الكانات <tspan direction="ltr" unicode-bidi="bidi-override">±٢٠</tspan> مم · الشبك الملحوم <tspan direction="ltr" unicode-bidi="bidi-override">±٥</tspan> مم</text>
+<text x="700" y="556" class="note" style="font-size:30px">وعدد الأسياخ في المتر مايقلش عن الرسومات التنفيذية</text>
 </svg>
