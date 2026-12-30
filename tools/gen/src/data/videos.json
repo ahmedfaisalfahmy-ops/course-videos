@@ -13,17 +13,50 @@
       "kind": "file",
       "title": "الدرس كامل — الخنزيرة وتوقيع المحاور",
       "duration": "8:50"
+    },
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-11-15/lesson-11.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — الخنزيرة وتوقيع محاور المبنى",
+      "duration": "3:49"
     }
   ],
-  "10": [],
-  "11": [],
-  "12": [],
+  "10": [
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-11-15/lesson-12.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — الأعمال المساحية والمناسيب",
+      "duration": "0:56"
+    }
+  ],
+  "11": [
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-11-15/lesson-13.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — الخوازيق: تنفيذها واستلامها",
+      "duration": "1:24"
+    }
+  ],
+  "12": [
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-11-15/lesson-14.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — البشّة وطبقة الإحلال",
+      "duration": "1:37"
+    }
+  ],
   "13": [
     {
       "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lesson-15/lesson-15.mp4",
       "kind": "file",
       "title": "الدرس كامل — الخرسانة العادية",
       "duration": "7:52"
+    },
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-11-15/lesson-15.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — الخرسانة العادية",
+      "duration": "4:14"
     }
   ],
   "14": [
