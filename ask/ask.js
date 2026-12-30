@@ -55,7 +55,10 @@ function addMessage({ role, text, files, tag }) {
         img.alt = f.name || 'صورة';
         box.appendChild(img);
       } else {
-        const chip = el('span', 'ap-file-chip', (f.name || 'ملف') + ' · ' + humanSize(f.size || 0));
+        const chip = el('span', 'ap-file-chip');
+        const nm = document.createElement('bdi');
+        nm.textContent = (f.name || 'ملف') + ' · ' + humanSize(f.size || 0);
+        chip.appendChild(nm);
         box.appendChild(chip);
       }
     });
@@ -113,7 +116,12 @@ function renderPreview() {
       img.alt = f.name;
       chip.appendChild(img);
     }
-    chip.appendChild(el('span', 'ap-pv-name', f.name + ' · ' + humanSize(f.size)));
+    const nm = el('span', 'ap-pv-name');
+    const bdi = document.createElement('bdi');
+    bdi.textContent = f.name;
+    nm.appendChild(bdi);
+    nm.appendChild(document.createTextNode(' · ' + humanSize(f.size)));
+    chip.appendChild(nm);
     const x = el('button', null, '×');
     x.type = 'button';
     x.setAttribute('aria-label', 'شيل ' + f.name);
