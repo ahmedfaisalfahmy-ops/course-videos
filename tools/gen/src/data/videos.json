@@ -31,22 +31,84 @@
   "16": [],
   "17": [],
   "18": [],
-  "19": [],
-  "20": [],
-  "21": [],
+  "19": [
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-16-30/lesson-21.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — اختبار دمك الردم (Field Density Test)",
+      "duration": "1:33"
+    }
+  ],
+  "20": [
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-16-30/lesson-22.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — البلاطة الأرضية (Slab on Grade)",
+      "duration": "1:19"
+    }
+  ],
+  "21": [
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-16-30/lesson-23.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — الأخشاب وعدة النجار",
+      "duration": "1:30"
+    }
+  ],
   "22": [
     {
       "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lesson-16/lesson-16.mp4",
       "kind": "file",
       "title": "الدرس كامل — الشدة المعدنية والخشبية",
       "duration": "8:22"
+    },
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-16-30/lesson-24.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — الشدات المعدنية وأنظمتها",
+      "duration": "2:24"
     }
   ],
-  "23": [],
-  "24": [],
-  "25": [],
-  "26": [],
-  "27": [],
+  "23": [
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-16-30/lesson-25.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — أساسيات التسليح: التقطيع والتربيط والغطاء",
+      "duration": "1:26"
+    }
+  ],
+  "24": [
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-16-30/lesson-26.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — اختبارات الحديد والتسليح",
+      "duration": "1:19"
+    }
+  ],
+  "25": [
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-16-30/lesson-27.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — حصر كميات الحديد وطلب الحديد",
+      "duration": "1:13"
+    }
+  ],
+  "26": [
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-16-30/lesson-28.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — حصر كميات الخشب والشدة",
+      "duration": "1:00"
+    }
+  ],
+  "27": [
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-16-30/lesson-30.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — نجارة الأعمدة",
+      "duration": "1:12"
+    }
+  ],
   "28": [
     {
       "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-31-54/lesson-31.mp4",
@@ -261,6 +323,12 @@
       "kind": "file",
       "title": "الدرس كامل — التفاوتات المسموح بها في التسليح",
       "duration": "7:08"
+    },
+    {
+      "url": "https://github.com/ahmedfaisalfahmy-ops/course-videos/releases/download/lessons-16-30/lesson-29.mp4",
+      "kind": "file",
+      "title": "الدرس كامل — التفاوتات المسموح بها في التسليح (السماحيات)",
+      "duration": "3:18"
     }
   ]
 }
