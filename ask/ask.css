@@ -9,14 +9,24 @@
   --r:16px;
 }
 *{box-sizing:border-box}
-html{height:100%; width:100%; max-width:100%; overflow:hidden; -webkit-text-size-adjust:100%; text-size-adjust:100%}
+html,body{
+  height:100%; width:100%; max-width:100%; margin:0; padding:0;
+  overflow:hidden; -webkit-text-size-adjust:100%; text-size-adjust:100%;
+}
 body{
-  margin:0; padding:0; background:var(--page); color:var(--ink);
+  background:var(--page); color:var(--ink);
   font-family:var(--font); font-size:15px; line-height:1.65;
-  -webkit-font-smoothing:antialiased; -webkit-text-size-adjust:100%; text-size-adjust:100%;
-  width:100%; max-width:100%; height:100vh; height:100dvh; height:var(--app-h, 100dvh);
-  display:flex; flex-direction:column; overflow:hidden; overflow-x:hidden;
-  overscroll-behavior:none; touch-action:pan-y;
+  -webkit-font-smoothing:antialiased; overscroll-behavior:none;
+}
+
+/* ---------- app shell: plain flow, one flex column ----------
+   مفيش position:fixed ولا absolute ولا أي JS بيحسب الارتفاع.
+   المتصفح هو اللي بيظبط الارتفاع مع الكيبورد (interactive-widget=resizes-content)،
+   و#app بياخد ارتفاع منطقة العرض، و#thread هو السكرول الوحيد. */
+#app{
+  display:flex; flex-direction:column;
+  height:100vh; height:100dvh; height:100%;
+  min-height:0; overflow:hidden; background:var(--page);
 }
 
 /* ---------- header ---------- */
@@ -59,13 +69,10 @@ body{
   border:1px solid rgba(192,138,78,.4); background:rgba(192,138,78,.1);
 }
 
-/* ---------- thread ---------- */
-.ap-main{
-  flex:1 1 auto; display:flex; flex-direction:column; min-height:0; overflow:hidden;
-  width:100%; max-width:100%; margin:0; touch-action:pan-y;
-}
+/* ---------- messages: the only scroller ---------- */
 .ap-thread{
-  flex:1 1 auto; min-height:0; overflow-y:auto; overscroll-behavior:contain;
+  flex:1 1 auto; min-height:0; width:100%; max-width:100%;
+  overflow-y:auto; overscroll-behavior:contain;
   -webkit-overflow-scrolling:touch; scrollbar-width:thin; touch-action:pan-y;
   padding:14px 12px 6px; display:flex; flex-direction:column; gap:10px;
 }
@@ -181,7 +188,4 @@ body{
   .ap-thread{padding-top:10px}
   #input{max-height:84px}
   .ap-note{display:none}
-}
-  .ap-main{background:var(--page); border-inline:1px solid var(--hair-2); min-height:0; height:100%}
-  .ap-bubble{max-width:70%; font-size:15px}
 }
