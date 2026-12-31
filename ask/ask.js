@@ -105,7 +105,7 @@ function addMessage({ role, text, files, tag, figures, sources }) {
       const bits = [];
       if (x.clause) bits.push('بند ' + isoNums(x.clause));
       if (x.table) bits.push('جدول (' + isoNums(x.table) + ')');
-      if (x.page) bits.push('ص ' + isoNums(x.page));
+      if (x.page) bits.push('صفحة ' + isoNums(x.page) + ' من ملف الكود');
       return bits.join(' — ');
     }).join(' · ');
     bubble.appendChild(src);
