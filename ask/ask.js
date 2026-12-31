@@ -87,14 +87,18 @@ function humanSize(b) {
 /* ---------- messages ---------- */
 
 // keep numeric identifiers (5-3-2, 2-106) in reading order inside RTL text
+function isoRun(s) {
+  return String(s).replace(/([0-9A-Za-z]+(?:[-\u2013\u2014][0-9A-Za-z]+)+)/g, '\u2066$1\u2069');
+}
+
 function isoNums(s) {
-  return String(s).replace(/(\d+(?:[-\u2013\u2014]\d+)+)/g, '\u2066$1\u2069');
+  return String(s).replace(/([0-9A-Za-z]+(?:[-\u2013\u2014][0-9A-Za-z]+)+)/g, '\u2066$1\u2069');
 }
 
 function addMessage({ role, text, files, tag, figures, sources }) {
   const row = el('div', 'ap-msg ' + (role === 'user' ? 'is-user' : 'is-bot'));
   const bubble = el('div', 'ap-bubble');
-  bubble.textContent = text;
+  bubble.textContent = isoRun(text);
 
   if (figures && figures.length) {
     figures.forEach((svg) => {
