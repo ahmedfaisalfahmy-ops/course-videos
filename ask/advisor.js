@@ -60,9 +60,16 @@ const normQ = (s) => (s || '')
   .replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
   .toLowerCase();
 
-function hits(question, groups) {
+function hits(question, groups, stems) {
   const q = normQ(question);
-  return groups.every((g) => g.some((k) => q.includes(normQ(k))));
+  if (!stems) stems = new Set(q.split(' '));
+  const has = (k) => {
+    const kk = normQ(k);
+    if (q.includes(kk)) return true;
+    for (const t of stems) if (t === kk || (kk.length >= 3 && t.startsWith(kk)) || (t.length >= 3 && kk.startsWith(t))) return true;
+    return false;
+  };
+  return groups.every((g) => g.some(has));
 }
 
 export const ENGINE_READY = true;
@@ -72,8 +79,33 @@ export async function askAdvisor({ question, files } = {}) {
   if (!q) return { text: NOT_COVERED_TEXT, sources: [] };
 
   const t = await topics();
-  const strong = (t.topics || []).find((x) => x.match && hits(q, x.match));
-  const weak = strong || (t.topics || []).find((x) => x.match_weak && hits(q, x.match_weak));
+  let stems = null, M = null;
+  try {
+    M = await matcher();
+    stems = new Set();
+    for (const w of normQ(q).split(' ')) {
+      stems.add(w);
+      for (const s of M.synOf(w)) stems.add(s);
+      for (const s of M.tokens(w)) stems.add(s);
+    }
+  } catch (e) { /* البحث مش متاح */ }
+  const strong = (t.topics || []).find((x) => x.match && hits(q, x.match, stems));
+  let weak = strong || (t.topics || []).find((x) => x.match_weak && hits(q, x.match_weak, stems));
+  if (!weak && stems) {
+    // مطابقة جزئية: موضوع تتوفر فيه مجموعتان من كلماته على الأقل
+    let bestT = null, bestN = 0;
+    for (const x of (t.topics || [])) {
+      const gs = x.match || [];
+      const n = gs.filter((g) => g.some((k) => {
+        const kk = normQ(k);
+        if (normQ(q).includes(kk)) return true;
+        for (const st of stems) if (st === kk || (kk.length >= 3 && st.startsWith(kk)) || (st.length >= 3 && kk.startsWith(st))) return true;
+        return false;
+      })).length;
+      if (n > bestN) { bestN = n; bestT = x; }
+    }
+    if (bestN >= 2) weak = bestT;
+  }
 
   if (weak) {
     const figs = await figures();
@@ -82,19 +114,19 @@ export async function askAdvisor({ question, files } = {}) {
       text: (weak.answer_ar || []).join('\n'),
       figures: svg ? [svg] : [],
       sources: weak.sources || [],
-      note: strong ? undefined : 'جاوبت على أساس إنك بتسأل عن الأعمدة. لو تقصد عنصر تاني قولي.',
+      note: strong ? undefined : (weak.note_ar || 'جاوبت على أساس إنك بتسأل عن الأعمدة. لو تقصد عنصر تاني قولي.'),
     };
   }
 
   // مفيش موضوع مُجهّز → أقرب بند من نص الكود
   try {
-    const m = await matcher();
+    const m = M || (await matcher());
     const idx = await codeIndex(m);
     const best = m.rank(idx, q, 1)[0];
     if (best && best.score > 4) {
       return {
-        text: NOT_COVERED_TEXT,
-        sources: [],
+        text: 'أقرب حاجة في الكود لسؤالك صفحة ' + best.page + ' من ملف الكود. لسه مفيش عندي إجابة مُراجَعة للبند ده.',
+        sources: [{ page: String(best.page) }],
       };
     }
   } catch (e) {

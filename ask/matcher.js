@@ -16,10 +16,18 @@ const SYN = {
   'اعمده': ['عمود'], 'عمود': ['اعمده'],
   'اساسات': ['قواعد', 'اساس'], 'قواعد': ['اساس'],
   'متاخر': ['تاخر'], 'اتاخر': ['تاخر'], 'تاخير': ['تاخر'],
-  'منسوب': ['منسوب'], 'صب': ['صب'], 'تغطيه': ['غطاء'],
+  'منسوب': ['منسوب', 'ميزان'], 'ميزان': ['منسوب'], 'صب': ['صب', 'صبه'],
+  'فرمونه': ['شده', 'شدات', 'فرم'], 'فورم': ['شده', 'فرم'], 'شده': ['فرم', 'شدات', 'فك'],
+  'كمره': ['كمرات', 'بيم'], 'بيم': ['كمره', 'كمرات'], 'كمرات': ['كمره'],
+  'باكيه': ['بلاطه', 'سقف'], 'سقف': ['بلاطه'], 'بلاطه': ['سقف', 'بلاطات'],
+  'كفر': ['غطاء'], 'غطاء': ['كفر'], 'بسكوته': ['كرسي', 'كراسي'], 'كرسي': ['كراسي', 'بسكوته'],
+  'ركنه': ['زاويه', 'ركن'], 'زاويه': ['ركن'], 'بايظ': ['تالف', 'صدا', 'شروخ'],
+  'واقفه': ['تاخر', 'شك'], 'متاخره': ['تاخر'], 'شكاره': ['اسمنت', 'شيكاره'],
+  'رتبه': ['رتب', 'مقاومه'], 'العربيه': ['خلطه', 'خرسانه'], 'مظبوط': ['مسافات', 'رص', 'تثبيت'], 'مضبوط': ['مسافات', 'رص'], 'هبوط': ['هبوط', 'قوام'], 'قوام': ['هبوط', 'تشغيليه'],
 };
 
 const SUF = ['ات', 'ون', 'ين', 'ان', 'ها', 'هم', 'ية', 'يه', 'ه', 'ي', 'ا'];
+const PREF = ['وال', 'بال', 'كال', 'فال', 'لل', 'ال', 'و', 'ف', 'ب', 'ل', 'ك'];
 
 export function norm(s) {
   s = (s || '').normalize('NFKC');
@@ -30,13 +38,29 @@ export function norm(s) {
 }
 
 export function stem(t) {
-  if (t.startsWith('وال') && t.length > 6) t = t.slice(3);
-  else if (t.startsWith('بال') && t.length > 6) t = t.slice(3);
-  else if (t.startsWith('ال') && t.length > 4) t = t.slice(2);
+  t = t.replace(/(.)\1{2,}/g, '$1$1');
+  let changed = true;
+  while (changed) {
+    changed = false;
+    for (const p of PREF) {
+      if (t.startsWith(p) && t.length - p.length >= 3) { t = t.slice(p.length); changed = true; break; }
+    }
+  }
   for (const s of SUF) {
     if (t.length - s.length >= 3 && t.endsWith(s)) { t = t.slice(0, -s.length); break; }
   }
   return t;
+}
+
+const SYNS = {};
+export function synOf(t) {
+  if (!Object.keys(SYNS).length) {
+    for (const k of Object.keys(SYN)) {
+      const ks = stem(norm(k));
+      SYNS[ks] = (SYNS[ks] || []).concat(SYN[k].map((x) => stem(norm(x))));
+    }
+  }
+  return SYNS[stem(norm(t))] || [];
 }
 
 export function tokens(text) {
@@ -48,7 +72,7 @@ export function expand(text) {
   const out = new Map();
   for (const t of tokens(text)) {
     out.set(t, Math.max(out.get(t) || 0, 1));
-    for (const s of (SYN[t] || [])) out.set(stem(s), Math.max(out.get(stem(s)) || 0, 0.55));
+    for (const s of synOf(t)) out.set(stem(s), Math.max(out.get(stem(s)) || 0, 0.55));
   }
   return out;
 }
@@ -79,18 +103,26 @@ export function rank(idx, question, limit = 3) {
   for (let i = 0; i + 1 < qwords.length; i++) bigrams.push(qwords[i] + ' ' + qwords[i + 1]);
   const out = [];
   for (const p of idx.pages) {
+    const raw = idx.norm[p] || '';
+    if (raw.length < 400) continue;                 // أغلفة وصفحات فارغة
     const set = idx.toks[p];
     let hit = 0, total = 0;
     for (const t of qt) {
       const w = idf(idx, t) * (qmap.get(t) || 1);
       total += w;
-      if (set.has(t)) hit += w;
+      if (set.has(t)) { hit += w; continue; }
+      // مطابقة بادئة: الكلمة أو جذرها بداية كلمة في الصفحة (يتحمّل أخطاء الـOCR)
+      if (t.length >= 3) {
+        for (const x of set) {
+          if (x.startsWith(t) || t.startsWith(x)) { hit += w * 0.72; break; }
+        }
+      }
     }
     if (!hit) continue;
-    let s = hit;
-    const text = norm(idx.norm[p]);
-    for (const b of bigrams) if (text.includes(b)) s += 1.1 * Math.max(...qt.map(t => idf(idx, t)));
-    if (hit >= total * 0.999) s *= 1.5;          // كل كلمات السؤال موجودة
+    let s = hit / Math.sqrt(Math.max(1, raw.length / 900));
+    const text = norm(raw);
+    for (const b of bigrams) if (text.includes(b)) s += 0.8;
+    if (hit >= total * 0.999) s *= 1.35;
     out.push({ page: Number(p), score: s });
   }
   out.sort((a, b) => b.score - a.score);
