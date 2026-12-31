@@ -1,4 +1,9 @@
-import { askAdvisor } from './advisor.js';
+const BUILD_TAG = (document.querySelector('meta[name="build"]') || {}).content || '';
+let advisorP = null;
+function advisor() {
+  if (!advisorP) advisorP = import('./advisor.js?v=' + encodeURIComponent(BUILD_TAG));
+  return advisorP;
+}
 
 const WELCOME = 'معاك م/ أحمد فيصل فهمي — مدرس مساعد كلية الهندسة، اتفضل اسأل';
 const PHONE = '01095907227';
@@ -255,7 +260,7 @@ async function submit() {
   const typing = showTyping();
   let reply;
   try {
-    reply = await askAdvisor({ question, files });
+    reply = await (await advisor()).askAdvisor({ question, files });
   } catch (err) {
     reply = { text: 'حصل خطأ في الاتصال بالمحرك. جرّب تاني.' };
   }

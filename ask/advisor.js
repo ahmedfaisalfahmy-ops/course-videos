@@ -45,7 +45,7 @@ function figures() {
 }
 
 async function matcher() {
-  if (!matcherP) matcherP = import('./matcher.js');
+  if (!matcherP) matcherP = import('./matcher.js?v=' + encodeURIComponent(BUILD));
   return matcherP;
 }
 
