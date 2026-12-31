@@ -1,6 +1,7 @@
 import { askAdvisor } from './advisor.js';
 
 const WELCOME = 'معاك م/ أحمد فيصل فهمي — مدرس مساعد كلية الهندسة، اتفضل اسأل';
+const PHONE = '01095907227';
 
 const SUGGESTS = [
   'إيه أقل غطاء خرساني مسموح للأعمدة؟',
@@ -18,6 +19,7 @@ const sendBtn = document.getElementById('send');
 const fileInput = document.getElementById('file');
 const preview = document.getElementById('preview');
 const newChatBtn = document.getElementById('newChat');
+const newChatRow = document.getElementById('newChatRow');
 
 let pendingFiles = [];
 let busy = false;
@@ -150,11 +152,16 @@ fileInput.addEventListener('change', () => {
 
 /* ---------- composer ---------- */
 function autoGrow() {
-  input.style.height = 'auto';
-  input.style.height = Math.min(input.scrollHeight, 120) + 'px';
+  // ارتفاع خانة الكتابة ثابت (52px) زي شات التطبيق — مفيش تمدّد.
+  input.scrollTop = 0;
 }
 input.addEventListener('input', autoGrow);
 input.addEventListener('focus', () => setTimeout(scrollDown, 300));
+
+/* مفيش pinch-zoom على الصفحة */
+document.addEventListener('gesturestart', (e) => e.preventDefault());
+document.addEventListener('gesturechange', (e) => e.preventDefault());
+document.addEventListener('gestureend', (e) => e.preventDefault());
 input.addEventListener('keydown', (e) => {
   if (e.key === 'Enter' && !e.shiftKey) {
     e.preventDefault();
@@ -171,6 +178,7 @@ async function submit() {
   sendBtn.disabled = true;
 
   const files = pendingFiles.slice();
+  if (newChatRow) newChatRow.hidden = false;
   addMessage({ role: 'user', text: question, files });
   input.value = '';
   autoGrow();
@@ -199,7 +207,6 @@ async function submit() {
 
 /* ---------- new chat ---------- */
 newChatBtn.addEventListener('click', () => {
-  thread.innerHTML = '';
   pendingFiles = [];
   renderPreview();
   start();
@@ -210,7 +217,9 @@ newChatBtn.addEventListener('click', () => {
 
 /* ---------- start ---------- */
 function start() {
-  addMessage({ role: 'bot', text: WELCOME });
+  thread.innerHTML = '';
+  if (newChatRow) { newChatRow.hidden = true; thread.appendChild(newChatRow); }
+  addMessage({ role: 'bot', text: WELCOME, tag: PHONE });
   thread.appendChild(suggests);
   renderSuggests();
 }
