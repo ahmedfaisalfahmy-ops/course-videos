@@ -83,6 +83,8 @@ body{
 .ap-msg.is-user .ap-bubble a{color:var(--gold-2)}
 .ap-bubble .ap-tag{display:block; margin-top:6px; font-size:12.5px; color:var(--ink-3); letter-spacing:.02em}
 .ap-msg.is-user .ap-bubble .ap-tag{color:rgba(251,247,240,.6)}
+.ap-figure{margin-top:9px; width:100%; max-width:100%; min-width:0; border-radius:12px; overflow:hidden; background:#f7f3ec}
+.ap-figure svg{display:block; width:100%; height:auto}
 .ap-files{display:flex; flex-wrap:wrap; gap:6px; margin-top:7px}
 .ap-files img{width:76px; height:76px; object-fit:cover; border-radius:10px}
 .ap-file-chip{
@@ -163,14 +165,3 @@ body{
   .ap-note{display:none}
 }
 
-/* ---------- diagnostics strip: only with ?debug=1 ---------- */
-#diag{
-  position:fixed; left:0; right:0; bottom:0; z-index:9999;
-  display:block; width:100%; max-width:100%;
-  background:#000; color:#00ff66;
-  font:11px/1.28 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  padding:5px 6px; white-space:pre-wrap; overflow-wrap:anywhere;
-  max-height:5.6em; overflow:hidden;
-  direction:ltr; text-align:left; pointer-events:none;
-}
-#diag[hidden]{display:none}

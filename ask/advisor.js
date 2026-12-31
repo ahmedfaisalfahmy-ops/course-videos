@@ -1,39 +1,105 @@
 /* =====================================================================
    askAdvisor — نقطة الاتصال الوحيدة بمحرك الإجابات.
    ---------------------------------------------------------------------
-   المرحلة الحالية: المحرك لسه مش متوصّل. الدالة بترجع رد مؤقت واضح،
-   ومفيش أي إجابة هندسية متولّدة هنا. لما يتركب المحرك (المرحلة ٢:
-   بحث في نص الكود المصري ECP 203 + صورة صفحة البند) تتغيّر جسم الدالة
-   دي بس، والواجهة هتشتغل زي ما هي.
+   المحرك كله بيشتغل في المتصفح: مفيش سيرفر، مفيش خدمة مدفوعة، مفيش مفتاح.
+   الترتيب:
+     1) موضوع مُجهّز (topics.json) مطابق للسؤال → إجابة من بند الكود + رسم مولّد.
+     2) مفيش موضوع → بحث في نص الكود المستخرج (code-text.json) وإرجاع أقرب بند.
+     3) مفيش أي حاجة → الصفحة بتقول بصراحة إن الكود مش بيغطي السؤال.
+   الأرقام كلها متحررة من صورة الصفحة نفسها، مش من OCR، ومكتوب معاها رقم
+   الصفحة والبند في sources عشان تتراجع.
 
-   العقد المتوقّع من المحرك:
-     input : { question: string, files: Array<File> }
-     output: {
-       text:    string,              // نص الإجابة
-       sources: Array<{              // اختياري: بنود/صفحات الكود
-         clause?: string,            //   رقم البند
-         page?: number,              //   رقم الصفحة
-         image?: string              //   رابط صورة الصفحة
-       }>,
-       note?: string                 // ملاحظة تظهر تحت الإجابة
-     }
+   input : { question: string, files: Array<File> }
+   output: { text: string, figures?: string[], sources?: Array<object>, note?: string }
    ===================================================================== */
 
-export const ENGINE_READY = false;
+const NOT_COVERED_TEXT =
+  'السؤال ده مش لاقي له بند في الكود المصري ECP 203 من اللي عندي، ومش هخترع إجابة.\n' +
+  'لو تحب، صيغ السؤال بطريقة تانية (نوع العنصر + المشكلة اللي قابلتك في الموقع) وأنا أدور تاني.';
 
-const NOT_CONNECTED_TEXT =
-  'المحرك لسه مش متوصّل بالكود المصري، فمش هقدر أجاوب على السؤال ده دلوقتي.\n' +
-  'مفيش إجابة هندسية متولّدة هنا — السؤال محفوظ في المحادثة بس.';
+let topicsP = null;
+let figuresP = null;
+let matcherP = null;
+let indexP = null;
+
+const loadJSON = (url) => fetch(url).then((r) => {
+  if (!r.ok) throw new Error('failed ' + url);
+  return r.json();
+});
+
+function topics() {
+  if (!topicsP) topicsP = loadJSON('./data/topics.json').catch(() => ({ topics: [] }));
+  return topicsP;
+}
+
+function figures() {
+  if (!figuresP) figuresP = loadJSON('./data/figures.json').catch(() => ({}));
+  return figuresP;
+}
+
+async function matcher() {
+  if (!matcherP) matcherP = import('./matcher.js');
+  return matcherP;
+}
+
+async function codeIndex(m) {
+  if (!indexP) {
+    indexP = loadJSON('./data/code-text.json').then((code) => m.buildIndex(code));
+  }
+  return indexP;
+}
+
+const normQ = (s) => (s || '')
+  .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+  .replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
+  .toLowerCase();
+
+function hits(question, groups) {
+  const q = normQ(question);
+  return groups.every((g) => g.some((k) => q.includes(normQ(k))));
+}
+
+export const ENGINE_READY = true;
 
 export async function askAdvisor({ question, files } = {}) {
-  // ↓↓↓ المرحلة ٢ بتركب هنا. مفيش أي إجابة متولّدة قبل كده.
-  if (!ENGINE_READY) {
-    await new Promise((r) => setTimeout(r, 650));
+  const q = (question || '').trim();
+  if (!q) return { text: NOT_COVERED_TEXT, sources: [] };
+
+  const t = await topics();
+  const strong = (t.topics || []).find((x) => x.match && hits(q, x.match));
+  const weak = strong || (t.topics || []).find((x) => x.match_weak && hits(q, x.match_weak));
+
+  if (weak) {
+    const figs = await figures();
+    const svg = figs[weak.figure + ':1:gt'];
     return {
-      text: NOT_CONNECTED_TEXT,
-      sources: [],
-      note: files && files.length ? `مرفق مع السؤال: ${files.length} ملف` : undefined,
+      text: (weak.answer_ar || []).join('\n'),
+      figures: svg ? [svg] : [],
+      sources: weak.sources || [],
+      note: strong ? undefined : 'جاوبت على أساس إنك بتسأل عن الأعمدة. لو تقصد عنصر تاني قولي.',
     };
   }
-  throw new Error('المحرك مش متوصّل');
+
+  // مفيش موضوع مُجهّز → أقرب بند من نص الكود
+  try {
+    const m = await matcher();
+    const idx = await codeIndex(m);
+    const best = m.rank(idx, q, 1)[0];
+    if (best && best.score > 4) {
+      const snip = m.snippet(idx.norm[String(best.page)], q);
+      return {
+        text: 'مفيش عندي إجابة مُراجَعة للسؤال ده، وأقرب بند في الكود هو صفحة ' + best.page + ':\n' + snip,
+        sources: [{ page: best.page }],
+        note: 'النص ده مستخرج من الكود بالـOCR، فالأرقام فيه غير موثوقة. راجع الصفحة نفسها قبل ما تعتمد عليه.',
+      };
+    }
+  } catch (e) {
+    /* الفشل في تحميل البحث ما يمنعش الصفحة من الرد */
+  }
+
+  return {
+    text: NOT_COVERED_TEXT,
+    sources: [],
+    note: files && files.length ? 'مرفق مع السؤال: ' + files.length + ' ملف' : undefined,
+  };
 }

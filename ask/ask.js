@@ -41,39 +41,10 @@ function syncShell() {
   window.scrollTo(0, 0);
   document.documentElement.scrollTop = 0;
   document.body.scrollTop = 0;
-  updateDiag();
 }
 
 /* ---------- شريط تشخيص: بيظهر بس مع ?debug=1 ---------- */
-const diagEl = document.getElementById('diag');
-const DEBUG = new URLSearchParams(location.search).get('debug') === '1';
 
-function updateDiag() {
-  if (!DEBUG || !diagEl) return;
-  const vv = window.visualViewport;
-  const vw = vv && vv.width ? vv.width : window.innerWidth;
-  const de = document.documentElement;
-  const bd = document.body;
-  const off = [];
-  const all = document.querySelectorAll('body *');
-  for (let i = 0; i < all.length && off.length < 3; i++) {
-    const e = all[i];
-    if (e === diagEl) continue;
-    const r = e.getBoundingClientRect();
-    if (r.width === 0 && r.height === 0) continue;
-    if (r.left < -0.5 || r.right > vw + 0.5) {
-      const name = (e.className || e.tagName).toString().split(' ')[0].slice(0, 18);
-      off.push(name + ' ' + Math.round(r.left) + '/' + Math.round(r.right));
-    }
-  }
-  diagEl.textContent = [
-    'win ' + innerWidth + 'x' + innerHeight + ' dpr' + devicePixelRatio + ' scr' + screen.width + 'x' + screen.height,
-    'vv ' + (vv ? Math.round(vv.width) + 'x' + Math.round(vv.height) + ' s' + vv.scale.toFixed(2) + ' o' + Math.round(vv.offsetLeft) + ',' + Math.round(vv.offsetTop) : 'n/a'),
-    'de ' + de.clientWidth + '/' + de.scrollWidth + ' ch' + de.clientHeight + '/' + de.scrollHeight + ' bd ' + bd.clientWidth + '/' + bd.scrollWidth,
-    'off: ' + (off.length ? off.join(' | ') : 'none') + ' | ' + ((navigator.userAgent.match(/Chrome\/[\d.]+/) || ['ua?'])[0].replace('Chrome/', 'c'))
-  ].join('\n');
-  diagEl.hidden = false;
-}
 
 function syncShellTwice() {
   syncShell();
@@ -109,10 +80,30 @@ function humanSize(b) {
 }
 
 /* ---------- messages ---------- */
-function addMessage({ role, text, files, tag }) {
+function addMessage({ role, text, files, tag, figures, sources }) {
   const row = el('div', 'ap-msg ' + (role === 'user' ? 'is-user' : 'is-bot'));
   const bubble = el('div', 'ap-bubble');
   bubble.textContent = text;
+
+  if (figures && figures.length) {
+    figures.forEach((svg) => {
+      const box = el('div', 'ap-figure');
+      box.innerHTML = svg;
+      bubble.appendChild(box);
+    });
+  }
+
+  if (sources && sources.length) {
+    const src = el('span', 'ap-tag');
+    src.textContent = 'المصدر: ' + sources.map((x) => {
+      const bits = [];
+      if (x.clause) bits.push('بند ' + x.clause);
+      if (x.table) bits.push('جدول (' + x.table + ')');
+      if (x.page) bits.push('ص ' + x.page);
+      return bits.join(' — ');
+    }).join(' · ');
+    bubble.appendChild(src);
+  }
 
   if (files && files.length) {
     const box = el('div', 'ap-files');
@@ -267,6 +258,8 @@ async function submit() {
     role: 'bot',
     text: reply.text,
     tag: reply.note,
+    figures: reply.figures,
+    sources: reply.sources,
   });
 
   busy = false;
