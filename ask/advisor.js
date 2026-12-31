@@ -71,7 +71,7 @@ export async function askAdvisor({ question, files } = {}) {
 
   if (weak) {
     const figs = await figures();
-    const svg = figs[weak.figure + ':1:gt'];
+    const svg = figs[weak.figure_key || (weak.figure + ':1:gt')];
     return {
       text: (weak.answer_ar || []).join('\n'),
       figures: svg ? [svg] : [],
