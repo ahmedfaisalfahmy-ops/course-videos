@@ -86,13 +86,25 @@ function humanSize(b) {
 
 /* ---------- messages ---------- */
 
-// keep numeric identifiers (5-3-2, 2-106) in reading order inside RTL text
+// كل جزيرة لاتينية أو رياضية (حروف لاتينية أو يونانية مع شرطات أو شرطة سفلية أو أقواس
+// أو رموز) تتلف في عزل ثنائي الاتجاه، عشان تفضل مقروءة من الشمال لليمين جوه نص عربي.
+var LATRUN = /[A-Za-z0-9\u0370-\u03FF_\[\](){}.,:;+\-*\/=<>·×÷\u2212\u2248\u2264\u2265\u221a%°²³′″ \t]+/g;
 function isoRun(s) {
-  return String(s).replace(/([0-9A-Za-z]+(?:[-\u2013\u2014][0-9A-Za-z]+)+)/g, '\u2066$1\u2069');
+  return String(s).replace(LATRUN, function (m) {
+    if (!/[A-Za-z\u0370-\u03FF]/.test(m)) return m;
+    var lead = m.match(/^\s*/)[0];
+    var trail = m.match(/\s*$/)[0];
+    var core = m.slice(lead.length, m.length - trail.length);
+    var tail = '';
+    var punct = core.match(/[.,:;]+$/);
+    if (punct) { tail = punct[0]; core = core.slice(0, core.length - tail.length); }
+    if (!core) return m;
+    return lead + '\u2066' + core + '\u2069' + tail + trail;
+  });
 }
 
 function isoNums(s) {
-  return String(s).replace(/([0-9A-Za-z]+(?:[-\u2013\u2014][0-9A-Za-z]+)+)/g, '\u2066$1\u2069');
+  return isoRun(s);
 }
 
 function addMessage({ role, text, files, tag, figures, sources }) {

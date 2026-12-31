@@ -85,6 +85,8 @@ body{
 .ap-msg.is-user .ap-bubble .ap-tag{color:rgba(251,247,240,.6)}
 .ap-figure{margin-top:9px; width:100%; max-width:100%; min-width:0; border-radius:12px; overflow:hidden; background:#f7f3ec}
 .ap-figure svg{display:block; width:100%; height:auto}
+.ap-figure .ap-tbl{display:block; cursor:zoom-in}
+.ap-figure img{display:block; width:100%; height:auto; background:#fff}
 .ap-files{display:flex; flex-wrap:wrap; gap:6px; margin-top:7px}
 .ap-files img{width:76px; height:76px; object-fit:cover; border-radius:10px}
 .ap-file-chip{
