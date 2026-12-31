@@ -165,3 +165,7 @@ body{
   .ap-note{display:none}
 }
 
+
+/* الصور: تكبير المعادلات على الموبايل — الفقاعة اللي فيها صورة تاخد عرض أوسع والصورة تمتد على الحواف */
+.ap-bubble:has(.ap-figure){max-width:96%}
+.ap-bubble .ap-figure{margin-inline:-8px; width:calc(100% + 16px); max-width:none}

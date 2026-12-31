@@ -66,10 +66,18 @@ function hits(question, groups, stems) {
   const has = (k) => {
     const kk = normQ(k);
     if (q.includes(kk)) return true;
-    for (const t of stems) if (t === kk || (kk.length >= 3 && t.startsWith(kk)) || (t.length >= 3 && kk.startsWith(t))) return true;
+    for (const t of stems) if (t === kk || (kk.length >= 3 && !kk.includes(' ') && t.startsWith(kk)) || (t.length >= 3 && !kk.includes(' ') && kk.startsWith(t))) return true;
     return false;
   };
   return groups.every((g) => g.some(has));
+}
+
+function numNorm(s) {
+  return String(s)
+    .replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660))
+    .replace(/[\u06F0-\u06F9]/g, (d) => String(d.charCodeAt(0) - 0x06F0))
+    .replace(/[\u066B]/g, '.')
+    .replace(/[\u066C]/g, '');
 }
 
 export const ENGINE_READY = true;
@@ -89,7 +97,19 @@ export async function askAdvisor({ question, files } = {}) {
       for (const s of M.tokens(w)) stems.add(s);
     }
   } catch (e) { /* البحث مش متاح */ }
-  const strong = (t.topics || []).find((x) => x.match && hits(q, x.match, stems));
+  // رقم معادلة أو جدول صريح في السؤال → الموضوع بتاعه مباشرة
+  const qn = numNorm(normQ(q));
+  let numPick = null, numBest = 0;
+  for (const x of (t.topics || [])) {
+    for (const a of (x.num || [])) {
+      const an = numNorm(normQ(a));
+      if (!an || an.length <= numBest) continue;
+      const re = new RegExp('(^|[^0-9])' + an.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^0-9])');
+      if (re.test(qn)) { numBest = an.length; numPick = x; }
+    }
+  }
+
+  const strong = numPick || (t.topics || []).find((x) => x.match && hits(q, x.match, stems));
   let weak = strong || (t.topics || []).find((x) => x.match_weak && hits(q, x.match_weak, stems));
   if (!weak && stems) {
     // مطابقة جزئية: موضوع تتوفر فيه مجموعتان من كلماته على الأقل
@@ -99,7 +119,7 @@ export async function askAdvisor({ question, files } = {}) {
       const n = gs.filter((g) => g.some((k) => {
         const kk = normQ(k);
         if (normQ(q).includes(kk)) return true;
-        for (const st of stems) if (st === kk || (kk.length >= 3 && st.startsWith(kk)) || (st.length >= 3 && kk.startsWith(st))) return true;
+        for (const st of stems) if (st === kk || (kk.length >= 3 && !kk.includes(' ') && st.startsWith(kk)) || (st.length >= 3 && !kk.includes(' ') && kk.startsWith(st))) return true;
         return false;
       })).length;
       if (n > bestN) { bestN = n; bestT = x; }
@@ -114,7 +134,7 @@ export async function askAdvisor({ question, files } = {}) {
       text: (weak.answer_ar || []).join('\n'),
       figures: svg ? [svg] : [],
       sources: weak.sources || [],
-      note: strong ? undefined : (weak.note_ar || 'جاوبت على أساس إنك بتسأل عن الأعمدة. لو تقصد عنصر تاني قولي.'),
+      note: weak.note_ar || ((strong && !numPick) ? undefined : 'جاوبت على أساس إنك بتسأل عن الأعمدة. لو تقصد عنصر تاني قولي.'),
     };
   }
 
