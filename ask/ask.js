@@ -24,6 +24,40 @@ const newChatRow = document.getElementById('newChatRow');
 let pendingFiles = [];
 let busy = false;
 
+/* ---------- shell: يتبع المساحة المرئية بدل 100dvh ----------
+   لما الكيبورد يفتح، كروم بيسكرول الـlayout viewport عشان يقرّب الخانة،
+   فالترويسة كانت تطلع بره الشاشة وما ترجعش. هنا بنثبّت #app على المساحة
+   المرئية (visualViewport) وبنرجّع السكرول لصفر باستمرار. */
+const appEl = document.getElementById('app');
+
+function syncShell() {
+  const vv = window.visualViewport;
+  const h = vv && vv.height ? vv.height : window.innerHeight;
+  const top = vv && typeof vv.offsetTop === 'number' ? vv.offsetTop : 0;
+  if (appEl) {
+    appEl.style.height = Math.round(h) + 'px';
+    appEl.style.transform = 'translateY(' + Math.round(top) + 'px)';
+  }
+  window.scrollTo(0, 0);
+  document.documentElement.scrollTop = 0;
+  document.body.scrollTop = 0;
+}
+
+function syncShellTwice() {
+  syncShell();
+  requestAnimationFrame(() => { syncShell(); });
+}
+
+if (window.visualViewport) {
+  window.visualViewport.addEventListener('resize', syncShellTwice);
+  window.visualViewport.addEventListener('scroll', syncShellTwice);
+}
+window.addEventListener('resize', syncShellTwice);
+window.addEventListener('orientationchange', syncShellTwice);
+window.addEventListener('scroll', syncShell);
+window.addEventListener('load', syncShellTwice);
+syncShell();
+
 /* ---------- helpers ---------- */
 function el(tag, cls, text) {
   const n = document.createElement(tag);
@@ -156,7 +190,10 @@ function autoGrow() {
   input.scrollTop = 0;
 }
 input.addEventListener('input', autoGrow);
-input.addEventListener('focus', () => setTimeout(scrollDown, 300));
+input.addEventListener('focus', () => {
+  syncShellTwice();
+  setTimeout(() => { syncShellTwice(); scrollDown(); }, 300);
+});
 
 /* مفيش pinch-zoom على الصفحة */
 document.addEventListener('gesturestart', (e) => e.preventDefault());

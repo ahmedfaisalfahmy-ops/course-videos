@@ -8,27 +8,31 @@
 }
 *{box-sizing:border-box}
 html,body{
+  position:fixed; inset:0;
   height:100%; width:100%; max-width:100%; margin:0; padding:0;
-  overflow:hidden; -webkit-text-size-adjust:100%; text-size-adjust:100%;
+  overflow:hidden; overscroll-behavior:none;
+  -webkit-text-size-adjust:100%; text-size-adjust:100%;
 }
 body{
   background:var(--beige); color:var(--ink);
-  font-family:var(--font); font-size:16px; line-height:1.6;
+  font-family:var(--font); font-size:17px; line-height:1.6; font-weight:400;
   -webkit-font-smoothing:antialiased; overscroll-behavior:none;
 }
 
 /* ---------- app shell: one flex column, no fixed/absolute, no height JS ---------- */
 #app{
+  position:fixed; inset:0;
   display:flex; flex-direction:column;
-  height:100vh; height:100dvh; height:100%;
-  min-height:0; overflow:hidden; background:var(--beige);
+  height:100%; min-height:0; overflow:hidden;
+  background:var(--beige);
+  will-change:transform;
 }
 
 /* ---------- header: thin, back arrow + title only ---------- */
 .ap-head{
   flex:0 0 auto; width:100%; max-width:100%; min-width:0;
   display:flex; align-items:center; gap:10px;
-  padding:calc(env(safe-area-inset-top) + 7px) 12px 7px;
+  padding:calc(env(safe-area-inset-top) + 6px) 12px 6px;
   background:var(--navy); color:var(--cream);
 }
 .ap-back{
@@ -39,7 +43,7 @@ body{
 .ap-back svg{width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
 .ap-head-name{
   flex:1 1 auto; min-width:0; text-align:center;
-  font-size:15.5px; font-weight:700; color:var(--cream);
+  font-size:17px; font-weight:700; color:var(--cream);
   white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
   padding-inline-end:32px; /* يوازن سهم الرجوع عشان العنوان يبقى في النص */
 }
@@ -67,8 +71,8 @@ body{
 .ap-msg.is-user{justify-content:flex-start}   /* RTL: right side */
 .ap-msg.is-bot{justify-content:flex-end}      /* RTL: left side */
 .ap-bubble{
-  max-width:82%; min-width:0; padding:9px 13px; border-radius:16px;
-  font-size:15.5px; line-height:1.65; white-space:pre-wrap;
+  max-width:82%; min-width:0; padding:10px 14px; border-radius:16px;
+  font-size:17px; line-height:1.6; font-weight:400; white-space:pre-wrap;
   overflow-wrap:anywhere; word-break:break-word;
 }
 .ap-msg.is-bot .ap-bubble{background:#fff; color:var(--ink); border:0}
@@ -99,8 +103,8 @@ body{
   display:flex; align-items:center; justify-content:space-between; gap:8px;
   width:100%; max-width:100%; min-width:0;
   white-space:normal; overflow-wrap:anywhere; word-break:break-word;
-  font:inherit; font-size:15px; line-height:1.4; text-align:right;
-  padding:10px 13px; border-radius:14px; cursor:pointer;
+  font:inherit; font-size:17px; line-height:1.45; font-weight:400; text-align:right;
+  padding:12px 14px; border-radius:16px; cursor:pointer;
   background:#fff; color:var(--ink); border:1px solid var(--hair);
 }
 .ap-chip::after{content:"؟"; color:var(--gold); font-weight:700; font-size:13px; flex:0 0 auto}
@@ -124,8 +128,8 @@ body{
 
 .ap-row{
   display:flex; align-items:center; gap:8px;
-  height:52px; padding:0 6px;
-  background:#fff; border:1px solid var(--hair); border-radius:22px;
+  height:54px; padding:0 6px;
+  background:#fff; border:1px solid var(--hair); border-radius:24px;
 }
 .ap-icon-btn{
   flex:0 0 auto; width:40px; height:40px; border-radius:50%; border:0; cursor:pointer;
@@ -135,7 +139,7 @@ body{
 #input{
   flex:1 1 auto; min-width:0; height:34px; max-height:34px;
   border:0; outline:0; resize:none; background:transparent; overflow-y:auto;
-  font:inherit; font-size:15px; line-height:1.45; color:var(--ink);
+  font:inherit; font-size:17px; line-height:1.45; color:var(--ink);
   padding:0 2px;
 }
 .ap-send{
@@ -144,12 +148,12 @@ body{
 }
 .ap-send svg{width:19px; height:19px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
 .ap-send:disabled{opacity:.42; cursor:default}
-.ap-note{margin:7px 2px 0; font-size:10.5px; color:var(--ink-3); text-align:right}
+.ap-note{margin:7px 2px 0; font-size:12px; color:var(--ink-3); text-align:right}
 
 @media (max-width:359px){
-  .ap-head-name{font-size:14.5px}
+  .ap-head-name{font-size:16px}
   .ap-bubble{max-width:88%}
-  .ap-chip{font-size:14px; padding:9px 11px}
+  .ap-chip{font-size:16px; padding:11px 12px}
 }
 @media (max-height:680px){
   .ap-head{padding-top:calc(env(safe-area-inset-top) + 5px); padding-bottom:5px}
