@@ -80,6 +80,12 @@ function humanSize(b) {
 }
 
 /* ---------- messages ---------- */
+
+// keep numeric identifiers (5-3-2, 2-106) in reading order inside RTL text
+function isoNums(s) {
+  return String(s).replace(/(\d+(?:[-\u2013\u2014]\d+)+)/g, '\u2066$1\u2069');
+}
+
 function addMessage({ role, text, files, tag, figures, sources }) {
   const row = el('div', 'ap-msg ' + (role === 'user' ? 'is-user' : 'is-bot'));
   const bubble = el('div', 'ap-bubble');
@@ -97,9 +103,9 @@ function addMessage({ role, text, files, tag, figures, sources }) {
     const src = el('span', 'ap-tag');
     src.textContent = 'المصدر: ' + sources.map((x) => {
       const bits = [];
-      if (x.clause) bits.push('بند ' + x.clause);
-      if (x.table) bits.push('جدول (' + x.table + ')');
-      if (x.page) bits.push('ص ' + x.page);
+      if (x.clause) bits.push('بند ' + isoNums(x.clause));
+      if (x.table) bits.push('جدول (' + isoNums(x.table) + ')');
+      if (x.page) bits.push('ص ' + isoNums(x.page));
       return bits.join(' — ');
     }).join(' · ');
     bubble.appendChild(src);
