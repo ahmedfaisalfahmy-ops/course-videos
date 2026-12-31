@@ -21,9 +21,11 @@ body{
 
 /* ---------- app shell: one flex column, no fixed/absolute, no height JS ---------- */
 #app{
-  position:fixed; inset:0;
+  position:fixed; left:0; right:auto; top:0;
+  width:100vw; max-width:100vw;
   display:flex; flex-direction:column;
-  height:100%; min-height:0; overflow:hidden;
+  height:100%; min-width:0; max-width:100%;
+  overflow:hidden; overflow-x:clip;
   background:var(--beige);
   will-change:transform;
 }
@@ -53,6 +55,7 @@ body{
   flex:1 1 auto; min-height:0; width:100%; max-width:100%;
   overflow-y:auto; overscroll-behavior:contain;
   -webkit-overflow-scrolling:touch; scrollbar-width:thin;
+  min-width:0; max-width:100%;
   padding:10px 12px; display:flex; flex-direction:column; gap:9px;
   background:var(--beige);
 }
@@ -67,9 +70,9 @@ body{
 }
 .ap-newchat svg{width:13px; height:13px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
 
-.ap-msg{display:flex; max-width:100%; min-width:0}
-.ap-msg.is-user{justify-content:flex-start}   /* RTL: right side */
-.ap-msg.is-bot{justify-content:flex-end}      /* RTL: left side */
+.ap-msg{display:flex; width:100%; max-width:100%; min-width:0}
+.ap-msg.is-user .ap-bubble{margin-inline-start:auto}  /* RTL: يلزق يمين */
+.ap-msg.is-bot .ap-bubble{margin-inline-end:auto}     /* RTL: يلزق شمال */
 .ap-bubble{
   max-width:82%; min-width:0; padding:10px 14px; border-radius:16px;
   font-size:17px; line-height:1.6; font-weight:400; white-space:pre-wrap;
@@ -112,7 +115,7 @@ body{
 
 /* ---------- composer: 52px, rounded 22px, attach right / send left ---------- */
 .ap-composer{
-  flex:0 0 auto; width:100%; max-width:100%;
+  flex:0 0 auto; width:100%; max-width:100%; min-width:0;
   padding:8px 12px calc(env(safe-area-inset-bottom) + 10px);
   background:var(--beige);
 }
@@ -148,7 +151,7 @@ body{
 }
 .ap-send svg{width:19px; height:19px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
 .ap-send:disabled{opacity:.42; cursor:default}
-.ap-note{margin:7px 2px 0; font-size:12px; color:var(--ink-3); text-align:right}
+.ap-note{margin:7px 2px 0; font-size:12px; max-width:100%; min-width:0; color:var(--ink-3); text-align:right}
 
 @media (max-width:359px){
   .ap-head-name{font-size:16px}
@@ -159,3 +162,15 @@ body{
   .ap-head{padding-top:calc(env(safe-area-inset-top) + 5px); padding-bottom:5px}
   .ap-note{display:none}
 }
+
+/* ---------- diagnostics strip: only with ?debug=1 ---------- */
+#diag{
+  position:fixed; left:0; right:0; bottom:0; z-index:9999;
+  display:block; width:100%; max-width:100%;
+  background:#000; color:#00ff66;
+  font:11px/1.28 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  padding:5px 6px; white-space:pre-wrap; overflow-wrap:anywhere;
+  max-height:5.6em; overflow:hidden;
+  direction:ltr; text-align:left; pointer-events:none;
+}
+#diag[hidden]{display:none}
