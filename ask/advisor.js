@@ -93,10 +93,8 @@ export async function askAdvisor({ question, files } = {}) {
     const best = m.rank(idx, q, 1)[0];
     if (best && best.score > 4) {
       return {
-        text: 'مفيش عندي إجابة مُراجَعة للسؤال ده لسه. جرّب تصيغه بنوع العنصر + المشكلة اللي في الموقع (مثال: أعمدة — الغطاء، كمرات — فك الشدة) وأنا أدور.\n' +
-              'ولو حابب تبدأ بنفسك، أقرب صفحة تخص الموضوع صفحة ' + best.page + ' من ملف الكود.',
-        sources: [{ page: best.page }],
-        note: 'النص ده مستخرج من الكود بالـOCR، فالأرقام فيه غير موثوقة. راجع الصفحة نفسها قبل ما تعتمد عليه.',
+        text: NOT_COVERED_TEXT,
+        sources: [],
       };
     }
   } catch (e) {
