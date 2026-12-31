@@ -22,7 +22,14 @@ let figuresP = null;
 let matcherP = null;
 let indexP = null;
 
-const loadJSON = (url) => fetch(url).then((r) => {
+const BUILD = (() => {
+  try {
+    const m = (document.querySelector('meta[name="build"]') || {}).content;
+    if (m) return m;
+  } catch (e) {}
+  return (location.search.match(/v=([^&]+)/) || [])[1] || '';
+})();
+const loadJSON = (url) => fetch(url + (BUILD ? (url.includes('?') ? '&' : '?') + 'v=' + encodeURIComponent(BUILD) : '')).then((r) => {
   if (!r.ok) throw new Error('failed ' + url);
   return r.json();
 });
@@ -86,9 +93,9 @@ export async function askAdvisor({ question, files } = {}) {
     const idx = await codeIndex(m);
     const best = m.rank(idx, q, 1)[0];
     if (best && best.score > 4) {
-      const snip = m.snippet(idx.norm[String(best.page)], q);
       return {
-        text: 'مفيش عندي إجابة مُراجَعة للسؤال ده، وأقرب بند في الكود هو صفحة ' + best.page + ':\n' + snip,
+        text: 'مفيش عندي إجابة مُراجَعة للسؤال ده في الكود اللي عندي، ومش هخترع بند.\n' +
+              'أقرب صفحة تخص الموضوع هي صفحة ' + best.page + ' من ملف الكود، راجعها بنفسك.',
         sources: [{ page: best.page }],
         note: 'النص ده مستخرج من الكود بالـOCR، فالأرقام فيه غير موثوقة. راجع الصفحة نفسها قبل ما تعتمد عليه.',
       };
