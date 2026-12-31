@@ -106,13 +106,14 @@ function addMessage({ role, text, files, tag, figures, sources }) {
 
   if (sources && sources.length) {
     const src = el('span', 'ap-tag');
-    src.textContent = 'المصدر: ' + sources.map((x) => {
+    src.style.whiteSpace = 'pre-line';
+    src.textContent = sources.map((x) => {
       const bits = [];
       if (x.clause) bits.push('بند ' + isoNums(x.clause));
       if (x.table) bits.push('جدول (' + isoNums(x.table) + ')');
-      if (x.page) bits.push('صفحة ' + isoNums(x.page) + ' من ملف الكود');
-      return bits.join(' — ');
-    }).join(' · ');
+      if (x.page) bits.push('صفحة ' + isoNums(x.page));
+      return bits.join(' · ');
+    }).join('\n');
     bubble.appendChild(src);
   }
 
